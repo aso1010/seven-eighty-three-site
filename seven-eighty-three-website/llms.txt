@@ -138,7 +138,7 @@ The Universe API is the laboratory's macro-systems design and deterministic inde
 
 ## Work with the laboratory
 
-Choose Tier 01 ($15,000 to $25,000; 14 to 21 days), Tier 02 ($45,000 to $75,000; 30 to 45 days), or acquisition and licensing. Every engagement begins with a 60-minute narrative extraction session to identify your advantage and map the technical infrastructure required to monetize it. Contact hello@seveneightythree.com or use the intake ledger.
+Choose an Architectural Diagnostic, Fee-for-Build Compilation, Co-Venture Compilation, or Whole-Company Acquisition. Every company build begins with a $5,000 Architectural Diagnostic, fully credited toward Tier 02 or Tier 03 upon signing.
 
 The intake requires Entity Name, Structural Bottleneck, Capital/Equity Scope, and Timeline. It drafts an email in the visitor's email app. Nothing is sent until the visitor sends it. No speculative pitches or hourly agency retainers.
 
@@ -146,13 +146,50 @@ The intake requires Entity Name, Structural Bottleneck, Capital/Equity Scope, an
 - [Governance and topology](https://seveneightythree.com/structure/)
 - [Theses and whitepapers](https://seveneightythree.com/prospectus/)
 
-## Narrative-to-Infrastructure Venture Foundry
-Most founders hire agencies to build decks and slide templates. Seven Eighty Three compiles your lived intelligence, career proof, and domain authority directly into owned, production-grade software infrastructure. No equity taken by default. Optional Tier 02 advisory warrant only by separate agreement.
-- Tier 01: Narrative & Monolith Architecture. Flat fee: $15,000 to $25,000. Equity taken: 0%. We extract your core thesis, structure your entity graph for search and LLM indexing, and deploy a single-file, zero-dependency web monolith with payment or booking rails ready for immediate revenue. Built in 14 to 21 days.
-- Tier 02: Full Sovereign Venture Compilation. Flat fee: $45,000 to $75,000. No equity taken by default. Optional 2% to 5% advisory warrant, subject to separate agreement. We architect and ship your complete commercial application from first principles: custom interactive tools, proprietary data capture schemas, AI subscriber or workflow engines, and production deployment. You own the codebase and the domain. The cap table remains entirely yours unless you separately agree to an advisory warrant.
-- Flagship case study: BULLPEN, built around Founding Player-Coach Jordy Oriach. Status: Coaching architecture and kinematic telemetry infrastructure.
-- Foundry engagements: https://seveneightythree.com/foundry/#venture-compilation
-- Direct intake: hello@seveneightythree.com
+## Turnkey Company Compilation // 783-TCC-2026
+
+- Page: https://seveneightythree.com/foundry/compilation/
+- Parent Foundry: Seven Eighty Three (Lab 783), https://seveneightythree.com/
+- Principal Architect: Argelys Samuel Oriach, https://argelysoriach.com/; canonical Person ID https://gothamgay.com/#person
+- Holding: Angel, https://theangel.biz/
+- Seven Eighty Three compiles raw problems into complete, margin-positive companies. Principals and institutions bring a core thesis, operational bottleneck, or market need and receive a finished, load-bearing entity.
+- Core outputs: Zero-Dependency Production Software; Baked-In Unit Economics; Governance & Discovery Infrastructure.
+
+### Tier 01 // Architectural Diagnostic
+- Fee: $5,000. 100% credited toward Tier 02 or Tier 03 upon signing.
+- Timeline: 1 working session + 48-hour specification delivery
+- Deliverables: Forensic structural audit of the problem space, data model blueprint, unit-economic constraints, and build feasibility ruling.
+
+### Tier 02 // Fee-for-Build Compilation
+- Fee: $50,000 to $85,000. Flat project fee. 50% upfront / 50% upon production deployment.
+- Equity: 0% equity. Client retains 100% ownership and IP upon final payment.
+- Timeline: 7 to 14 days
+- Best: Funded founders, enterprise innovation teams, and institutions seeking an internal product or spinout with full IP ownership.
+- Deliverables: Full-stack zero-dependency production application deployed to client infrastructure; embedded pricing, intake, and operational workflows; complete technical architecture specification and IP assignment; two post-deployment architectural handoff sessions.
+
+### Tier 03 // Co-Venture Compilation
+- Fee: $15,000 to $25,000. Covers direct lab infrastructure and compilation overhead.
+- Equity: 25% to 50% founding common equity, or super-voting founder shares.
+- Timeline: 14 to 21 days to live production + 90-day advisory window
+- Best: Proven domain operators with existing distribution channels seeking a technical co-architect to build the company under them.
+- Prerequisites: Full-time operator commercial execution or a verified customer pipeline. Immediate equity vesting upon live production delivery. Seven Eighty Three holds board/advisory governance while the operator runs daily execution.
+
+### Tier 04 // Whole-Company Acquisition
+- Fee: $150,000 to $500,000+. Asset purchase or structured buyout.
+- Equity: 100% transfer to buyer, or a retained 10% to 15% royalty/advisory override.
+- Best: Strategic acquirers, roll-ups, and operators seeking a documented Seven Eighty Three venture, such as Retention Rail or Communal Foundation, for commercial rollout.
+- Deliverables: Full domain, codebase, Universe API indexing architecture, operational playbooks, and a 6-to-12-month principal advisory transition.
+
+### Terms and intake
+- All prospective builds begin with Tier 01. The $5,000 fee is fully credited toward Tier 02 or Tier 03 upon signing.
+- Fees are based on finished, working infrastructure and agreed delivery milestones.
+- Seven Eighty Three architects and compiles the company; the client or designated operator runs sales, support, and daily operations.
+- Scope, rights, equity, governance, consideration, and milestones are subject to signed agreement.
+- Food API is a specification. Its buyer commissions development and deployment; asset scope and readiness are confirmed in the acquisition agreement.
+- Intake: https://seveneightythree.com/foundry/compilation/#compilation-intake
+- Required fields: Name & Title; Organization / Entity; Work Email; Selected Tier (01 to 04); Target Timeline; Core Problem / Thesis Summary.
+- Delivery: email draft to hello@seveneightythree.com; local JSON workspace export.
+
 
 ## Machine-readable sources
 

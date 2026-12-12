@@ -1462,3 +1462,45 @@ main .venture-title {
 main .pogo-coordinate{text-transform:none;color:#c8a265}.pogo-coordinate a{color:inherit}
 
 .holding-attribution{border-inline-start:1px solid #d9381e;padding-inline-start:8px}
+
+/* Compilation ledger and brief share the existing reading grid and tokens. */
+.compilation-ledger {
+  display: grid;
+  gap: var(--s-21);
+}
+.compilation-ledger > div {
+  display: grid;
+  gap: var(--s-8);
+}
+.compilation-ledger dt {
+  font: 400 var(--t-13)/1.5 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+.compilation-fields {
+  display: grid;
+  gap: var(--s-34);
+}
+.compilation-fields > * { min-width: 0; }
+.compilation-form select {
+  width: 100%;
+  min-width: 0;
+  min-height: var(--s-55);
+  padding: var(--s-13) var(--s-21);
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  color: var(--ink);
+  background: var(--void);
+  font: 400 var(--t-21)/1.618 var(--sans);
+}
+.compilation-form select:focus-visible,
+#compilation-intake:focus-visible {
+  outline: 1px solid var(--ink);
+  outline-offset: var(--s-8);
+}
+.compilation-form [hidden] { display: none; }
+.compilation-form .overview-links { gap: var(--s-21); }
+@media (min-width: 1200px) {
+  .compilation-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .compilation-summary { grid-column: 1 / -1; }
+}

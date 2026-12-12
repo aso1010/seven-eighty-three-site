@@ -35,7 +35,9 @@ for name in ['llms.txt','llm.txt']:
  for value in ['pogo-vet-01','https://pogo.vet','Pogo (Crown Heights','7.83 Hz','Not a veterinary clinic','The Ledger','The Floor','The Bowl','not establish therapeutic effects']:assert value in entry,(name,value)
 for route in ['index.html','foundry/index.html']:
  text=(ROOT/route).read_text();row=re.search(r'<article class="structure-entry pogo-entry".*?</article>',text,re.S)[0]
- assert '>POGO</a>' in row and 'class="pogo-coordinate content-label"' in row and 'Pogo Protocol' not in row
+ assert '>POGO</a>' in row and 'Pogo Protocol' not in row
+ if route=='index.html':assert row.count('href=https://pogo.vet')==1
+ else:assert 'class="pogo-coordinate content-label"' in row
  assert 'h3 class=entity-title' in row and 'NOT A CLINIC' in row and 'BASALT ACOUSTIC RAIL' in row
  assert 'down-regulate chronic hypervigilance' not in row and 'trigger vagal calm' not in row
 for path in ROOT.rglob('*'):

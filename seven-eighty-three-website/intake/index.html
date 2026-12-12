@@ -168,6 +168,9 @@
         "The Angel",
         "Sam Oriach",
         "Argelys Oriach"
+      ],
+      "sameAs": [
+        "https://argelysoriach.com/"
       ]
     },
     {
@@ -1758,48 +1761,110 @@
     {
       "@type": "Service",
       "@id": "https://seveneightythree.com/#venture-compilation",
-      "name": "Narrative-to-Infrastructure Venture Foundry",
+      "name": "Turnkey Company Compilation",
       "provider": {
         "@id": "https://seveneightythree.com/#organization"
       },
       "serviceType": "Venture Foundry & Systems Architecture",
       "areaServed": "Worldwide",
-      "description": "We extract a founder's core worldview and build the live, owned corporate entity from first principles: positioning, brand architecture, zero-dependency web monoliths, LLM discovery pipelines, working software or API engines, and direct commercial rails. Clients retain 100% of their equity by default. An optional Tier 02 advisory warrant requires separate agreement.",
+      "description": "Seven Eighty Three compiles raw problems into complete, margin-positive companies. Principals and institutions bring a core thesis, operational bottleneck, or market need and receive a finished, load-bearing entity.",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Seven Eighty Three Foundry Tiers",
+        "@id": "https://seveneightythree.com/foundry/compilation/#catalog",
+        "name": "783-TCC-2026 Compilation Tiers",
         "itemListElement": [
           {
             "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Tier 01: Narrative & Monolith Architecture",
-              "description": "Best for operators, athletes, and specialists turning domain authority into a direct-to-market storefront. Includes thesis extraction, a custom web monolith, payment or booking rails, and search/LLM indexing. Delivered in 14 to 21 days."
-            },
+            "@id": "https://seveneightythree.com/foundry/compilation/#offer-01",
+            "url": "https://seveneightythree.com/foundry/compilation/#tier-01",
+            "name": "Tier 01: Architectural Diagnostic",
+            "description": "$5,000. 100% credited toward Tier 02 or Tier 03 upon signing. 1 working session + 48-hour specification delivery Forensic structural audit of the problem space, data model blueprint, unit-economic constraints, and build feasibility ruling.",
             "priceSpecification": {
               "@type": "PriceSpecification",
-              "minPrice": "15000",
-              "maxPrice": "25000",
-              "priceCurrency": "USD"
+              "minPrice": "5000",
+              "priceCurrency": "USD",
+              "maxPrice": "5000"
+            },
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://seveneightythree.com/foundry/compilation/#service-01",
+              "name": "Architectural Diagnostic",
+              "description": "100% credited toward Tier 02 or Tier 03 upon signing. 1 working session + 48-hour specification delivery Forensic structural audit of the problem space, data model blueprint, unit-economic constraints, and build feasibility ruling.",
+              "provider": {
+                "@id": "https://seveneightythree.com/#organization"
+              }
             }
           },
           {
             "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Tier 02: Full Sovereign Venture Compilation",
-              "description": "Best for principals launching a software platform or data engine. Includes everything in Tier 01 plus custom interactive tools, proprietary data capture schemas, AI workflow integration, and multi-user onboarding. Delivered in 30 to 45 days. Optional 2% to 5% advisory warrant, subject to agreement. Delivery window: 30 to 45 days."
-            },
+            "@id": "https://seveneightythree.com/foundry/compilation/#offer-02",
+            "url": "https://seveneightythree.com/foundry/compilation/#tier-02",
+            "name": "Tier 02: Fee-for-Build Compilation",
+            "description": "$50,000 to $85,000. Flat project fee. 50% upfront / 50% upon production deployment. 0% equity. Client retains 100% ownership and IP upon final payment. 7 to 14 days Funded founders, enterprise innovation teams, and institutions seeking an internal product or spinout with full IP ownership. Full-stack zero-dependency production application deployed to client infrastructure; embedded pricing, intake, and operational workflows; complete technical architecture specification and IP assignment; two post-deployment architectural handoff sessions.",
             "priceSpecification": {
               "@type": "PriceSpecification",
-              "minPrice": "45000",
-              "maxPrice": "75000",
+              "minPrice": "50000",
+              "priceCurrency": "USD",
+              "maxPrice": "85000"
+            },
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://seveneightythree.com/foundry/compilation/#service-02",
+              "name": "Fee-for-Build Compilation",
+              "description": "Flat project fee. 50% upfront / 50% upon production deployment. 0% equity. Client retains 100% ownership and IP upon final payment. 7 to 14 days Funded founders, enterprise innovation teams, and institutions seeking an internal product or spinout with full IP ownership. Full-stack zero-dependency production application deployed to client infrastructure; embedded pricing, intake, and operational workflows; complete technical architecture specification and IP assignment; two post-deployment architectural handoff sessions.",
+              "provider": {
+                "@id": "https://seveneightythree.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "@id": "https://seveneightythree.com/foundry/compilation/#offer-03",
+            "url": "https://seveneightythree.com/foundry/compilation/#tier-03",
+            "name": "Tier 03: Co-Venture Compilation",
+            "description": "$15,000 to $25,000. Covers direct lab infrastructure and compilation overhead. 25% to 50% founding common equity, or super-voting founder shares. 14 to 21 days to live production + 90-day advisory window Proven domain operators with existing distribution channels seeking a technical co-architect to build the company under them. Full-time operator commercial execution or a verified customer pipeline. Immediate equity vesting upon live production delivery. Seven Eighty Three holds board/advisory governance while the operator runs daily execution.",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "15000",
+              "priceCurrency": "USD",
+              "maxPrice": "25000"
+            },
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://seveneightythree.com/foundry/compilation/#service-03",
+              "name": "Co-Venture Compilation",
+              "description": "Covers direct lab infrastructure and compilation overhead. 25% to 50% founding common equity, or super-voting founder shares. 14 to 21 days to live production + 90-day advisory window Proven domain operators with existing distribution channels seeking a technical co-architect to build the company under them. Full-time operator commercial execution or a verified customer pipeline. Immediate equity vesting upon live production delivery. Seven Eighty Three holds board/advisory governance while the operator runs daily execution.",
+              "provider": {
+                "@id": "https://seveneightythree.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "@id": "https://seveneightythree.com/foundry/compilation/#offer-04",
+            "url": "https://seveneightythree.com/foundry/compilation/#tier-04",
+            "name": "Tier 04: Whole-Company Acquisition",
+            "description": "$150,000 to $500,000+. Asset purchase or structured buyout. 100% transfer to buyer, or a retained 10% to 15% royalty/advisory override. Strategic acquirers, roll-ups, and operators seeking a documented Seven Eighty Three venture, such as Retention Rail or Communal Foundation, for commercial rollout. Full domain, codebase, Universe API indexing architecture, operational playbooks, and a 6-to-12-month principal advisory transition.",
+            "priceSpecification": {
+              "@type": "PriceSpecification",
+              "minPrice": "150000",
               "priceCurrency": "USD"
+            },
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://seveneightythree.com/foundry/compilation/#service-04",
+              "name": "Whole-Company Acquisition",
+              "description": "Asset purchase or structured buyout. 100% transfer to buyer, or a retained 10% to 15% royalty/advisory override. Strategic acquirers, roll-ups, and operators seeking a documented Seven Eighty Three venture, such as Retention Rail or Communal Foundation, for commercial rollout. Full domain, codebase, Universe API indexing architecture, operational playbooks, and a 6-to-12-month principal advisory transition.",
+              "provider": {
+                "@id": "https://seveneightythree.com/#organization"
+              }
             }
           }
         ]
       },
-      "url": "https://seveneightythree.com/foundry/#venture-compilation"
+      "url": "https://seveneightythree.com/foundry/compilation/",
+      "identifier": "783-TCC-2026",
+      "termsOfService": "https://seveneightythree.com/foundry/compilation/#terms"
     },
     {
       "@type": "Organization",
@@ -2126,12 +2191,149 @@
           "@id": "https://thisisnotalovestory.net/#work"
         }
       ]
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://seveneightythree.com/foundry/compilation/#overview",
+      "name": "Overview",
+      "isPartOf": {
+        "@id": "https://seveneightythree.com/foundry/compilation/#webpage"
+      }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://seveneightythree.com/foundry/compilation/#outputs",
+      "name": "Core outputs",
+      "isPartOf": {
+        "@id": "https://seveneightythree.com/foundry/compilation/#webpage"
+      }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://seveneightythree.com/foundry/compilation/#engagements",
+      "name": "Engagement tiers",
+      "isPartOf": {
+        "@id": "https://seveneightythree.com/foundry/compilation/#webpage"
+      }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://seveneightythree.com/foundry/compilation/#terms",
+      "name": "Terms",
+      "isPartOf": {
+        "@id": "https://seveneightythree.com/foundry/compilation/#webpage"
+      }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://seveneightythree.com/foundry/compilation/#scope",
+      "name": "Scope a compilation",
+      "isPartOf": {
+        "@id": "https://seveneightythree.com/foundry/compilation/#webpage"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://seveneightythree.com/foundry/compilation/#webpage",
+      "url": "https://seveneightythree.com/foundry/compilation/",
+      "name": "Turnkey Company Compilation | Lab 783",
+      "description": "A $5,000 architectural diagnostic, fee-for-build compilation, co-venture compilation, and whole-company acquisition. Scope a company build with Lab 783.",
+      "isPartOf": {
+        "@id": "https://seveneightythree.com/#website"
+      },
+      "about": {
+        "@id": "https://seveneightythree.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://seveneightythree.com/#venture-compilation"
+      },
+      "breadcrumb": {
+        "@id": "https://seveneightythree.com/foundry/compilation/#breadcrumbs"
+      },
+      "hasPart": [
+        {
+          "@id": "https://seveneightythree.com/foundry/compilation/#overview"
+        },
+        {
+          "@id": "https://seveneightythree.com/foundry/compilation/#outputs"
+        },
+        {
+          "@id": "https://seveneightythree.com/foundry/compilation/#engagements"
+        },
+        {
+          "@id": "https://seveneightythree.com/foundry/compilation/#terms"
+        },
+        {
+          "@id": "https://seveneightythree.com/foundry/compilation/#scope"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://seveneightythree.com/foundry/compilation/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://seveneightythree.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "The Foundry",
+          "item": "https://seveneightythree.com/foundry/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Turnkey Company Compilation",
+          "item": "https://seveneightythree.com/foundry/compilation/"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://seveneightythree.com/foundry/compilation/#sections",
+      "name": "Turnkey Company Compilation sections",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Overview",
+          "item": "https://seveneightythree.com/foundry/compilation/#overview"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Core outputs",
+          "item": "https://seveneightythree.com/foundry/compilation/#outputs"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Engagement tiers",
+          "item": "https://seveneightythree.com/foundry/compilation/#engagements"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Terms",
+          "item": "https://seveneightythree.com/foundry/compilation/#terms"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Scope a compilation",
+          "item": "https://seveneightythree.com/foundry/compilation/#scope"
+        }
+      ]
     }
   ]
 }
 </script>
 <link rel="me" href="https://theangel.biz/">
-</head><body class="subpage intake-page"><a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><nav class="site-nav" aria-label="Primary"><ul><li><a href="/">Home</a></li><li><a href="/capabilities/">Capabilities</a></li><li><a href="/structure/">Structure</a></li><li><a href="/prospectus/">Prospectus</a></li><li><a href="/work/">Selected work</a></li><li><a href="/intake/" aria-current="page">Intake</a></li><li class="carrier-item" hidden><details class="carrier-panel"><summary>Sound</summary><div class="carrier-controls"><button class="carrier-frequency" type="button" aria-label="Switch frequency to 783 Hz" disabled>[ FREQUENCY: 7.83 HZ ]</button><button class="carrier-toggle" type="button" aria-describedby="carrier-cue" aria-pressed="false" disabled>[ SOUND: OFF ]</button><span id="carrier-cue" class="carrier-cue">Take a moment to notice your body and soften any tension.</span></div></details></li></ul></nav></header><nav class="page-index" aria-label="On this page"><span class="index-label">On this page</span><ol><li><a href="#availability">Protocol</a></li><li><a href="#inquiry">Transmission</a></li></ol></nav><main class="container" id="main-content" tabindex="-1"><h1 class="intake-title">INTAKE LEDGER</h1><div class="intake-layout"><aside id="availability" class="intake-context" aria-labelledby="availability-title"><p class="meta-label">01 // Protocol</p><h2 id="availability-title">Foundry builds<br>Acquisition &amp; licensing</h2><p>Choose Tier 01 ($15,000 to $25,000), Tier 02 ($45,000 to $75,000), or acquisition and licensing. Include your route in the Capital/Equity Scope field. Every build begins with a 60-minute narrative extraction session.</p><div><h3 class="content-heading">Disqualifiers</h3><p>No speculative pitches. No hourly or fractional advisory retainers.</p></div><div><h3 class="content-heading">Terms</h3><p>Scope, rights, consideration, and milestones are subject to agreement.</p></div></aside><form id="inquiry" class="intake-form" action="mailto:hello@seveneightythree.com" method="post" enctype="text/plain" target="_blank" rel="noopener" aria-label="Intake ledger"><h2 class="content-heading">Transmission</h2><p id="intake-help"><span id="intake-architecture"></span>All four parameters are required. Drafting opens your email app with a message to <a href="mailto:hello@seveneightythree.com">hello@seveneightythree.com</a>. Nothing is sent until you send it.</p><div class="intake-field"><label for="intake-name">Entity Name <span>Required</span></label><input id="intake-name" name="Entity Name" autocomplete="organization" required maxlength="120"></div><div class="intake-field"><label for="intake-objective">Structural Bottleneck <span>Required</span></label><textarea id="intake-objective" name="Structural Bottleneck" required maxlength="2000" placeholder="The structural failure, its effects, and the required change."></textarea></div><div class="intake-field"><label for="intake-capital">Capital/Equity Scope <span>Required</span></label><textarea id="intake-capital" name="Capital/Equity Scope" required maxlength="1000" placeholder="Tier 01, Tier 02, or acquisition/licensing. Include your budget and proposed scope."></textarea></div><div class="intake-field"><label for="intake-timeline">Timeline <span>Required</span></label><input id="intake-timeline" name="Timeline" required maxlength="200" placeholder="Decision date and delivery window."></div><button class="cta" type="submit" aria-describedby="intake-help"><span>Draft transmission →</span></button><p class="intake-status" role="status" aria-live="polite"></p><noscript><p>The native form opens your email app. You can also email hello@seveneightythree.com directly with the four required parameters.</p></noscript></form></div></main><footer class="footer">
+</head><body class="subpage intake-page"><a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><nav class="site-nav" aria-label="Primary"><ul><li><a href="/">Home</a></li><li><a href="/capabilities/">Capabilities</a></li><li><a href="/structure/">Structure</a></li><li><a href="/prospectus/">Prospectus</a></li><li><a href="/work/">Selected work</a></li><li><a href="/intake/" aria-current="page">Intake</a></li><li class="carrier-item" hidden><details class="carrier-panel"><summary>Sound</summary><div class="carrier-controls"><button class="carrier-frequency" type="button" aria-label="Switch frequency to 783 Hz" disabled>[ FREQUENCY: 7.83 HZ ]</button><button class="carrier-toggle" type="button" aria-describedby="carrier-cue" aria-pressed="false" disabled>[ SOUND: OFF ]</button><span id="carrier-cue" class="carrier-cue">Take a moment to notice your body and soften any tension.</span></div></details></li></ul></nav></header><nav class="page-index" aria-label="On this page"><span class="index-label">On this page</span><ol><li><a href="#availability">Protocol</a></li><li><a href="#inquiry">Transmission</a></li></ol></nav><main class="container" id="main-content" tabindex="-1"><h1 class="intake-title">INTAKE LEDGER</h1><div class="intake-layout"><aside id="availability" class="intake-context" aria-labelledby="availability-title"><p class="meta-label">01 // Protocol</p><h2 id="availability-title">Foundry builds<br>Acquisition &amp; licensing</h2><p>Company builds begin with the $5,000 Architectural Diagnostic. <a href="/foundry/compilation/">Compare the four engagement tiers</a> or <a href="/foundry/compilation/#compilation-intake">scope a compilation</a>. Use this ledger for general foundry, acquisition, and licensing correspondence.</p><div><h3 class="content-heading">Disqualifiers</h3><p>No speculative pitches. No hourly or fractional advisory retainers.</p></div><div><h3 class="content-heading">Terms</h3><p>Scope, rights, consideration, and milestones are subject to agreement.</p></div></aside><form id="inquiry" class="intake-form" action="mailto:hello@seveneightythree.com" method="post" enctype="text/plain" target="_blank" rel="noopener" aria-label="Intake ledger"><h2 class="content-heading">Transmission</h2><p id="intake-help"><span id="intake-architecture"></span>All four parameters are required. Drafting opens your email app with a message to <a href="mailto:hello@seveneightythree.com">hello@seveneightythree.com</a>. Nothing is sent until you send it.</p><div class="intake-field"><label for="intake-name">Entity Name <span>Required</span></label><input id="intake-name" name="Entity Name" autocomplete="organization" required maxlength="120"></div><div class="intake-field"><label for="intake-objective">Structural Bottleneck <span>Required</span></label><textarea id="intake-objective" name="Structural Bottleneck" required maxlength="2000" placeholder="The structural failure, its effects, and the required change."></textarea></div><div class="intake-field"><label for="intake-capital">Capital/Equity Scope <span>Required</span></label><textarea id="intake-capital" name="Capital/Equity Scope" required maxlength="1000" placeholder="Architectural Diagnostic, fee-for-build, co-venture, or acquisition/licensing. Include your budget and proposed scope."></textarea></div><div class="intake-field"><label for="intake-timeline">Timeline <span>Required</span></label><input id="intake-timeline" name="Timeline" required maxlength="200" placeholder="Decision date and delivery window."></div><button class="cta" type="submit" aria-describedby="intake-help"><span>Draft transmission →</span></button><p class="intake-status" role="status" aria-live="polite"></p><noscript><p>The native form opens your email app. You can also email hello@seveneightythree.com directly with the four required parameters.</p></noscript></form></div></main><footer class="footer">
     <nav class="footer-map" aria-labelledby="footer-map-title">
       <h2 id="footer-map-title">Site map</h2>
       <ul>
@@ -2140,7 +2342,7 @@
         <li><a href="/structure/">Structure</a></li>
         <li><a href="/prospectus/">Theses &amp; whitepapers</a></li>
         <li><a href="/work/">Selected systems</a></li>
-        <li><a href="/foundry/">Foundry</a></li>
+        <li><a href="/foundry/">Foundry</a></li><li><a href="/foundry/compilation/">Company compilation</a></li>
         <li><a href="/case-study/">Case Study 00</a></li>
         <li><a href="/intake/">Intake</a></li>
       </ul>

@@ -110,7 +110,7 @@
       "description": "Canine lineage ledger and 7.83 Hz acoustic protocol built for Pogo. Breeder-record verification with licensed vets, sound, and slow-feeding design. Not a clinic."
     }
   ],
-  "protocol": "Tier 01 and Tier 02 company builds, acquisition, and enterprise licensing. Each build starts with a 60-minute narrative extraction session. Scope, rights, timelines, and terms are agreed before work starts.",
+  "protocol": "All company builds begin with a $5,000 Architectural Diagnostic, fully credited toward Tier 02 or Tier 03 upon signing. Output-based fees and ownership terms follow the four-tier compilation ledger.",
   "intake": {
     "url": "https://seveneightythree.com/intake/",
     "required_parameters": [
@@ -388,6 +388,34 @@
           "url": "https://seveneightythree.com/ventures/food-api/#acquisition"
         }
       ]
+    },
+    {
+      "name": "Turnkey Company Compilation",
+      "url": "https://seveneightythree.com/foundry/compilation/",
+      "title": "Turnkey Company Compilation | Lab 783",
+      "description": "A $5,000 architectural diagnostic, fee-for-build compilation, co-venture compilation, and whole-company acquisition. Scope a company build with Lab 783.",
+      "sections": [
+        {
+          "name": "Overview",
+          "url": "https://seveneightythree.com/foundry/compilation/#overview"
+        },
+        {
+          "name": "Core outputs",
+          "url": "https://seveneightythree.com/foundry/compilation/#outputs"
+        },
+        {
+          "name": "Engagement tiers",
+          "url": "https://seveneightythree.com/foundry/compilation/#engagements"
+        },
+        {
+          "name": "Terms",
+          "url": "https://seveneightythree.com/foundry/compilation/#terms"
+        },
+        {
+          "name": "Scope a compilation",
+          "url": "https://seveneightythree.com/foundry/compilation/#scope"
+        }
+      ]
     }
   ],
   "resources": {
@@ -404,10 +432,10 @@
     "status": "Production static site",
     "scope": "Systems architecture and edge infrastructure",
     "metrics": {
-      "document_bytes": 219274,
-      "shared_css_bytes": 31466,
+      "document_bytes": 229638,
+      "shared_css_bytes": 32562,
       "native_navigation_script_bytes": 7368,
-      "graph_nodes": 114,
+      "graph_nodes": 122,
       "embedded_font_families": 2,
       "core_runtime_resources": 3,
       "third_party_runtime_resources": 0
@@ -503,49 +531,111 @@
   "foundry_url": "https://seveneightythree.com/foundry/",
   "advisory": {
     "scope": [
-      "Tier 01: Narrative & Monolith Architecture",
-      "Tier 02: Full Sovereign Venture Compilation",
-      "Acquisition and enterprise licensing"
+      "Architectural Diagnostic",
+      "Fee-for-Build Compilation",
+      "Co-Venture Compilation",
+      "Whole-Company Acquisition"
     ],
     "inquiries": "hello@seveneightythree.com",
     "terms": "Scope, rights, timelines, and commercial terms are agreed before work starts."
   },
   "venture_compilation": {
     "id": "https://seveneightythree.com/#venture-compilation",
-    "name": "Narrative-to-Infrastructure Venture Foundry",
-    "description": "We extract a founder's core worldview and build the live, owned corporate entity from first principles: positioning, brand architecture, zero-dependency web monoliths, LLM discovery pipelines, working software or API engines, and direct commercial rails. Clients retain 100% of their equity by default. An optional Tier 02 advisory warrant requires separate agreement.",
+    "name": "Turnkey Company Compilation",
+    "description": "Seven Eighty Three compiles raw problems into complete, margin-positive companies. Principals and institutions bring a core thesis, operational bottleneck, or market need and receive a finished, load-bearing entity.",
     "tiers": [
       {
         "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Tier 01: Narrative & Monolith Architecture",
-          "description": "Best for operators, athletes, and specialists turning domain authority into a direct-to-market storefront. Includes thesis extraction, a custom web monolith, payment or booking rails, and search/LLM indexing. Delivered in 14 to 21 days."
-        },
+        "@id": "https://seveneightythree.com/foundry/compilation/#offer-01",
+        "url": "https://seveneightythree.com/foundry/compilation/#tier-01",
+        "name": "Tier 01: Architectural Diagnostic",
+        "description": "$5,000. 100% credited toward Tier 02 or Tier 03 upon signing. 1 working session + 48-hour specification delivery Forensic structural audit of the problem space, data model blueprint, unit-economic constraints, and build feasibility ruling.",
         "priceSpecification": {
           "@type": "PriceSpecification",
-          "minPrice": "15000",
-          "maxPrice": "25000",
-          "priceCurrency": "USD"
+          "minPrice": "5000",
+          "priceCurrency": "USD",
+          "maxPrice": "5000"
+        },
+        "itemOffered": {
+          "@type": "Service",
+          "@id": "https://seveneightythree.com/foundry/compilation/#service-01",
+          "name": "Architectural Diagnostic",
+          "description": "100% credited toward Tier 02 or Tier 03 upon signing. 1 working session + 48-hour specification delivery Forensic structural audit of the problem space, data model blueprint, unit-economic constraints, and build feasibility ruling.",
+          "provider": {
+            "@id": "https://seveneightythree.com/#organization"
+          }
         }
       },
       {
         "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Tier 02: Full Sovereign Venture Compilation",
-          "description": "Best for principals launching a software platform or data engine. Includes everything in Tier 01 plus custom interactive tools, proprietary data capture schemas, AI workflow integration, and multi-user onboarding. Delivered in 30 to 45 days. Optional 2% to 5% advisory warrant, subject to agreement. Delivery window: 30 to 45 days."
-        },
+        "@id": "https://seveneightythree.com/foundry/compilation/#offer-02",
+        "url": "https://seveneightythree.com/foundry/compilation/#tier-02",
+        "name": "Tier 02: Fee-for-Build Compilation",
+        "description": "$50,000 to $85,000. Flat project fee. 50% upfront / 50% upon production deployment. 0% equity. Client retains 100% ownership and IP upon final payment. 7 to 14 days Funded founders, enterprise innovation teams, and institutions seeking an internal product or spinout with full IP ownership. Full-stack zero-dependency production application deployed to client infrastructure; embedded pricing, intake, and operational workflows; complete technical architecture specification and IP assignment; two post-deployment architectural handoff sessions.",
         "priceSpecification": {
           "@type": "PriceSpecification",
-          "minPrice": "45000",
-          "maxPrice": "75000",
+          "minPrice": "50000",
+          "priceCurrency": "USD",
+          "maxPrice": "85000"
+        },
+        "itemOffered": {
+          "@type": "Service",
+          "@id": "https://seveneightythree.com/foundry/compilation/#service-02",
+          "name": "Fee-for-Build Compilation",
+          "description": "Flat project fee. 50% upfront / 50% upon production deployment. 0% equity. Client retains 100% ownership and IP upon final payment. 7 to 14 days Funded founders, enterprise innovation teams, and institutions seeking an internal product or spinout with full IP ownership. Full-stack zero-dependency production application deployed to client infrastructure; embedded pricing, intake, and operational workflows; complete technical architecture specification and IP assignment; two post-deployment architectural handoff sessions.",
+          "provider": {
+            "@id": "https://seveneightythree.com/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "@id": "https://seveneightythree.com/foundry/compilation/#offer-03",
+        "url": "https://seveneightythree.com/foundry/compilation/#tier-03",
+        "name": "Tier 03: Co-Venture Compilation",
+        "description": "$15,000 to $25,000. Covers direct lab infrastructure and compilation overhead. 25% to 50% founding common equity, or super-voting founder shares. 14 to 21 days to live production + 90-day advisory window Proven domain operators with existing distribution channels seeking a technical co-architect to build the company under them. Full-time operator commercial execution or a verified customer pipeline. Immediate equity vesting upon live production delivery. Seven Eighty Three holds board/advisory governance while the operator runs daily execution.",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": "15000",
+          "priceCurrency": "USD",
+          "maxPrice": "25000"
+        },
+        "itemOffered": {
+          "@type": "Service",
+          "@id": "https://seveneightythree.com/foundry/compilation/#service-03",
+          "name": "Co-Venture Compilation",
+          "description": "Covers direct lab infrastructure and compilation overhead. 25% to 50% founding common equity, or super-voting founder shares. 14 to 21 days to live production + 90-day advisory window Proven domain operators with existing distribution channels seeking a technical co-architect to build the company under them. Full-time operator commercial execution or a verified customer pipeline. Immediate equity vesting upon live production delivery. Seven Eighty Three holds board/advisory governance while the operator runs daily execution.",
+          "provider": {
+            "@id": "https://seveneightythree.com/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "@id": "https://seveneightythree.com/foundry/compilation/#offer-04",
+        "url": "https://seveneightythree.com/foundry/compilation/#tier-04",
+        "name": "Tier 04: Whole-Company Acquisition",
+        "description": "$150,000 to $500,000+. Asset purchase or structured buyout. 100% transfer to buyer, or a retained 10% to 15% royalty/advisory override. Strategic acquirers, roll-ups, and operators seeking a documented Seven Eighty Three venture, such as Retention Rail or Communal Foundation, for commercial rollout. Full domain, codebase, Universe API indexing architecture, operational playbooks, and a 6-to-12-month principal advisory transition.",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": "150000",
           "priceCurrency": "USD"
+        },
+        "itemOffered": {
+          "@type": "Service",
+          "@id": "https://seveneightythree.com/foundry/compilation/#service-04",
+          "name": "Whole-Company Acquisition",
+          "description": "Asset purchase or structured buyout. 100% transfer to buyer, or a retained 10% to 15% royalty/advisory override. Strategic acquirers, roll-ups, and operators seeking a documented Seven Eighty Three venture, such as Retention Rail or Communal Foundation, for commercial rollout. Full domain, codebase, Universe API indexing architecture, operational playbooks, and a 6-to-12-month principal advisory transition.",
+          "provider": {
+            "@id": "https://seveneightythree.com/#organization"
+          }
         }
       }
     ],
     "intake": "mailto:hello@seveneightythree.com?subject=Venture%20Compilation%20Inquiry",
-    "equity_retention": "100% founder equity by default. Optional Tier 02 advisory warrant only by separate agreement."
+    "equity_retention": "Tier 02: 100% client ownership and IP upon final payment. Tier 03: 25% to 50% founding common equity or super-voting founder shares. Tier 04: transfer or retained royalty/advisory terms by agreement.",
+    "url": "https://seveneightythree.com/foundry/compilation/",
+    "identifier": "783-TCC-2026"
   },
   "bullpen": {
     "name": "BULLPEN",
@@ -576,39 +666,99 @@
     "status": "Coaching infrastructure. Incubated with Jordy Oriach."
   },
   "foundry_service": {
-    "name": "Narrative-to-Infrastructure Venture Foundry",
-    "url": "https://seveneightythree.com/foundry/#venture-compilation",
-    "description": "We extract a founder's core worldview and build the live, owned corporate entity from first principles: positioning, brand architecture, zero-dependency web monoliths, LLM discovery pipelines, working software or API engines, and direct commercial rails. Clients retain 100% of their equity by default. An optional Tier 02 advisory warrant requires separate agreement.",
+    "name": "Turnkey Company Compilation",
+    "url": "https://seveneightythree.com/foundry/compilation/",
+    "description": "Seven Eighty Three compiles raw problems into complete, margin-positive companies. Principals and institutions bring a core thesis, operational bottleneck, or market need and receive a finished, load-bearing entity.",
     "offers": [
       {
         "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Tier 01: Narrative & Monolith Architecture",
-          "description": "Best for operators, athletes, and specialists turning domain authority into a direct-to-market storefront. Includes thesis extraction, a custom web monolith, payment or booking rails, and search/LLM indexing. Delivered in 14 to 21 days."
-        },
+        "@id": "https://seveneightythree.com/foundry/compilation/#offer-01",
+        "url": "https://seveneightythree.com/foundry/compilation/#tier-01",
+        "name": "Tier 01: Architectural Diagnostic",
+        "description": "$5,000. 100% credited toward Tier 02 or Tier 03 upon signing. 1 working session + 48-hour specification delivery Forensic structural audit of the problem space, data model blueprint, unit-economic constraints, and build feasibility ruling.",
         "priceSpecification": {
           "@type": "PriceSpecification",
-          "minPrice": "15000",
-          "maxPrice": "25000",
-          "priceCurrency": "USD"
+          "minPrice": "5000",
+          "priceCurrency": "USD",
+          "maxPrice": "5000"
+        },
+        "itemOffered": {
+          "@type": "Service",
+          "@id": "https://seveneightythree.com/foundry/compilation/#service-01",
+          "name": "Architectural Diagnostic",
+          "description": "100% credited toward Tier 02 or Tier 03 upon signing. 1 working session + 48-hour specification delivery Forensic structural audit of the problem space, data model blueprint, unit-economic constraints, and build feasibility ruling.",
+          "provider": {
+            "@id": "https://seveneightythree.com/#organization"
+          }
         }
       },
       {
         "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Tier 02: Full Sovereign Venture Compilation",
-          "description": "Best for principals launching a software platform or data engine. Includes everything in Tier 01 plus custom interactive tools, proprietary data capture schemas, AI workflow integration, and multi-user onboarding. Delivered in 30 to 45 days. Optional 2% to 5% advisory warrant, subject to agreement. Delivery window: 30 to 45 days."
-        },
+        "@id": "https://seveneightythree.com/foundry/compilation/#offer-02",
+        "url": "https://seveneightythree.com/foundry/compilation/#tier-02",
+        "name": "Tier 02: Fee-for-Build Compilation",
+        "description": "$50,000 to $85,000. Flat project fee. 50% upfront / 50% upon production deployment. 0% equity. Client retains 100% ownership and IP upon final payment. 7 to 14 days Funded founders, enterprise innovation teams, and institutions seeking an internal product or spinout with full IP ownership. Full-stack zero-dependency production application deployed to client infrastructure; embedded pricing, intake, and operational workflows; complete technical architecture specification and IP assignment; two post-deployment architectural handoff sessions.",
         "priceSpecification": {
           "@type": "PriceSpecification",
-          "minPrice": "45000",
-          "maxPrice": "75000",
+          "minPrice": "50000",
+          "priceCurrency": "USD",
+          "maxPrice": "85000"
+        },
+        "itemOffered": {
+          "@type": "Service",
+          "@id": "https://seveneightythree.com/foundry/compilation/#service-02",
+          "name": "Fee-for-Build Compilation",
+          "description": "Flat project fee. 50% upfront / 50% upon production deployment. 0% equity. Client retains 100% ownership and IP upon final payment. 7 to 14 days Funded founders, enterprise innovation teams, and institutions seeking an internal product or spinout with full IP ownership. Full-stack zero-dependency production application deployed to client infrastructure; embedded pricing, intake, and operational workflows; complete technical architecture specification and IP assignment; two post-deployment architectural handoff sessions.",
+          "provider": {
+            "@id": "https://seveneightythree.com/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "@id": "https://seveneightythree.com/foundry/compilation/#offer-03",
+        "url": "https://seveneightythree.com/foundry/compilation/#tier-03",
+        "name": "Tier 03: Co-Venture Compilation",
+        "description": "$15,000 to $25,000. Covers direct lab infrastructure and compilation overhead. 25% to 50% founding common equity, or super-voting founder shares. 14 to 21 days to live production + 90-day advisory window Proven domain operators with existing distribution channels seeking a technical co-architect to build the company under them. Full-time operator commercial execution or a verified customer pipeline. Immediate equity vesting upon live production delivery. Seven Eighty Three holds board/advisory governance while the operator runs daily execution.",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": "15000",
+          "priceCurrency": "USD",
+          "maxPrice": "25000"
+        },
+        "itemOffered": {
+          "@type": "Service",
+          "@id": "https://seveneightythree.com/foundry/compilation/#service-03",
+          "name": "Co-Venture Compilation",
+          "description": "Covers direct lab infrastructure and compilation overhead. 25% to 50% founding common equity, or super-voting founder shares. 14 to 21 days to live production + 90-day advisory window Proven domain operators with existing distribution channels seeking a technical co-architect to build the company under them. Full-time operator commercial execution or a verified customer pipeline. Immediate equity vesting upon live production delivery. Seven Eighty Three holds board/advisory governance while the operator runs daily execution.",
+          "provider": {
+            "@id": "https://seveneightythree.com/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "@id": "https://seveneightythree.com/foundry/compilation/#offer-04",
+        "url": "https://seveneightythree.com/foundry/compilation/#tier-04",
+        "name": "Tier 04: Whole-Company Acquisition",
+        "description": "$150,000 to $500,000+. Asset purchase or structured buyout. 100% transfer to buyer, or a retained 10% to 15% royalty/advisory override. Strategic acquirers, roll-ups, and operators seeking a documented Seven Eighty Three venture, such as Retention Rail or Communal Foundation, for commercial rollout. Full domain, codebase, Universe API indexing architecture, operational playbooks, and a 6-to-12-month principal advisory transition.",
+        "priceSpecification": {
+          "@type": "PriceSpecification",
+          "minPrice": "150000",
           "priceCurrency": "USD"
+        },
+        "itemOffered": {
+          "@type": "Service",
+          "@id": "https://seveneightythree.com/foundry/compilation/#service-04",
+          "name": "Whole-Company Acquisition",
+          "description": "Asset purchase or structured buyout. 100% transfer to buyer, or a retained 10% to 15% royalty/advisory override. Strategic acquirers, roll-ups, and operators seeking a documented Seven Eighty Three venture, such as Retention Rail or Communal Foundation, for commercial rollout. Full domain, codebase, Universe API indexing architecture, operational playbooks, and a 6-to-12-month principal advisory transition.",
+          "provider": {
+            "@id": "https://seveneightythree.com/#organization"
+          }
         }
       }
-    ]
+    ],
+    "identifier": "783-TCC-2026"
   },
   "practice": [
     "Venture Compilation",
@@ -786,5 +936,22 @@
   "holding_entity": "Angel",
   "holding_url": "https://theangel.biz/",
   "principal": "Argelys Samuel Oriach",
-  "principal_role": "Managing Principal, Angel"
+  "principal_role": "Managing Principal, Angel",
+  "compilation_intake": {
+    "url": "https://seveneightythree.com/foundry/compilation/#compilation-intake",
+    "email": "hello@seveneightythree.com",
+    "document_id": "783-TCC-2026",
+    "required_parameters": [
+      "Name & Title",
+      "Organization / Entity",
+      "Work Email",
+      "Selected Tier",
+      "Target Timeline",
+      "Core Problem / Thesis Summary"
+    ],
+    "delivery": [
+      "Email draft",
+      "Local JSON workspace export"
+    ]
+  }
 }
