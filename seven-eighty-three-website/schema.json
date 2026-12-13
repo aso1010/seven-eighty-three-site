@@ -7,9 +7,9 @@
       "name": "Seven Eighty Three",
       "alternateName": "Lab 783",
       "url": "https://seveneightythree.com/",
-      "description": "Operating Lab 01 under The Angel. Seven Eighty Three is an independent systems laboratory and venture foundry constructing zero-dependency digital infrastructure, the Universe API, and sovereign organizations whole.",
+      "description": "Seven Eighty Three (Lab 783) is Angel’s infrastructure engine, building zero-dependency digital systems, the Universe API, and turnkey companies. Angel Ventures grew out of the Lab 783 practice.",
       "founder": {
-        "@id": "https://gothamgay.com/#person"
+        "@id": "https://theangel.biz/#person"
       },
       "email": "hello@seveneightythree.com",
       "foundingDate": "2026-09",
@@ -79,7 +79,7 @@
         ]
       },
       "parentOrganization": {
-        "@id": "https://theangel.biz/#organization"
+        "@id": "https://angelventures.biz/#organization"
       },
       "department": [
         {
@@ -87,12 +87,12 @@
         }
       ],
       "funder": {
-        "@id": "https://theangel.biz/#organization"
+        "@id": "https://angelventures.biz/#organization"
       }
     },
     {
       "@type": "Person",
-      "@id": "https://gothamgay.com/#person",
+      "@id": "https://theangel.biz/#person",
       "name": "Argelys Samuel Oriach",
       "url": "https://gothamgay.com/",
       "jobTitle": "Managing Principal",
@@ -100,10 +100,10 @@
         "@id": "https://seveneightythree.com/structure/#webpage"
       },
       "worksFor": {
-        "@id": "https://theangel.biz/#organization"
+        "@id": "https://angelventures.biz/#organization"
       },
       "affiliation": {
-        "@id": "https://theangel.biz/#organization"
+        "@id": "https://angelventures.biz/#organization"
       },
       "alternateName": [
         "The Angel",
@@ -119,7 +119,7 @@
       "@id": "https://seveneightythree.com/#website",
       "url": "https://seveneightythree.com/",
       "name": "Seven Eighty Three",
-      "description": "Operating Lab 01 under The Angel. Seven Eighty Three is an independent systems laboratory and venture foundry constructing zero-dependency digital infrastructure, the Universe API, and sovereign organizations whole.",
+      "description": "Seven Eighty Three (Lab 783) is Angel’s infrastructure engine, building zero-dependency digital systems, the Universe API, and turnkey companies. Angel Ventures grew out of the Lab 783 practice.",
       "publisher": {
         "@id": "https://seveneightythree.com/#organization"
       },
@@ -137,18 +137,18 @@
       "sameAs": [
         "https://wild-lake.org/"
       ],
-      "description": "Operating Lab 02 under The Angel, alongside Seven Eighty Three. Talent architecture, sovereign A&R, and artist development. Not for sale.",
+      "description": "Wild Lake Studio (Wild-Lake) is a venture within Angel providing artistic direction, talent architecture, sovereign A&R, and artist development.",
       "parentOrganization": {
-        "@id": "https://theangel.biz/#organization"
+        "@id": "https://angelventures.biz/#organization"
       },
       "founder": {
-        "@id": "https://gothamgay.com/#person"
+        "@id": "https://theangel.biz/#person"
       },
       "subjectOf": {
         "@id": "https://seveneightythree.com/structure/#webpage"
       },
       "funder": {
-        "@id": "https://theangel.biz/#organization"
+        "@id": "https://angelventures.biz/#organization"
       }
     },
     {
@@ -168,7 +168,7 @@
       "description": "The Universe API is a macro-systems architecture and deterministic indexing framework operating below the query layer to govern structural indexing and deterministic data flow.",
       "url": "https://argelysoriach.com/universe-api/",
       "creator": {
-        "@id": "https://gothamgay.com/#person"
+        "@id": "https://theangel.biz/#person"
       },
       "subjectOf": {
         "@id": "https://pointzero.systems/#website"
@@ -228,10 +228,10 @@
       "url": "https://theangel.biz/",
       "name": "Angel",
       "about": {
-        "@id": "https://theangel.biz/#organization"
+        "@id": "https://angelventures.biz/#organization"
       },
       "publisher": {
-        "@id": "https://theangel.biz/#organization"
+        "@id": "https://angelventures.biz/#organization"
       },
       "alternateName": [
         "Angel Ventures",
@@ -305,7 +305,7 @@
       "url": "https://seveneightythree.com/case-study/",
       "description": "Lab 783 documented as its own first client. A production case study of static architecture, Fibonacci geometry, native browser interactions, and canonical entity indexing.",
       "author": {
-        "@id": "https://gothamgay.com/#person"
+        "@id": "https://theangel.biz/#person"
       },
       "publisher": {
         "@id": "https://seveneightythree.com/#organization"
@@ -346,7 +346,7 @@
       "name": "This Is Not a Love Story (Yankees)",
       "url": "https://thisisnotalovestory.net/",
       "author": {
-        "@id": "https://gothamgay.com/#person"
+        "@id": "https://theangel.biz/#person"
       }
     },
     {
@@ -360,10 +360,10 @@
         "@id": "https://basalt.fm/#organization"
       },
       "author": {
-        "@id": "https://gothamgay.com/#person"
+        "@id": "https://theangel.biz/#person"
       },
       "creator": {
-        "@id": "https://gothamgay.com/#person"
+        "@id": "https://theangel.biz/#person"
       },
       "sourceOrganization": {
         "@id": "https://seveneightythree.com/#organization"
@@ -387,10 +387,10 @@
       },
       "softwareVersion": "Preview-Live",
       "creator": {
-        "@id": "https://gothamgay.com/#person"
+        "@id": "https://theangel.biz/#person"
       },
       "author": {
-        "@id": "https://gothamgay.com/#person"
+        "@id": "https://theangel.biz/#person"
       },
       "provider": {
         "@id": "https://seveneightythree.com/#organization",
@@ -557,7 +557,7 @@
       "isPartOf": {
         "@id": "https://seveneightythree.com/#webpage"
       },
-      "description": "Operating Lab 01 under The Angel. Seven Eighty Three is an independent systems laboratory and venture foundry constructing zero-dependency digital infrastructure, the Universe API, and sovereign organizations whole."
+      "description": "Seven Eighty Three (Lab 783) is Angel’s infrastructure engine, building zero-dependency digital systems, the Universe API, and turnkey companies. Angel Ventures grew out of the Lab 783 practice."
     },
     {
       "@type": "WebPageElement",
@@ -1818,7 +1818,7 @@
       },
       "founder": [
         {
-          "@id": "https://gothamgay.com/#person"
+          "@id": "https://theangel.biz/#person"
         },
         {
           "@type": "Person",
@@ -1851,7 +1851,7 @@
         "@id": "https://seveneightythree.com/#organization"
       },
       "founder": {
-        "@id": "https://gothamgay.com/#person"
+        "@id": "https://theangel.biz/#person"
       },
       "description": "Human-operated acoustic calibration, mastering, and broadcast infrastructure. Entity Classification: Operating Company (Seven Eighty Three Subsidiary)."
     },
@@ -1870,7 +1870,7 @@
           "jobTitle": "Founder & CEO"
         },
         {
-          "@id": "https://gothamgay.com/#person"
+          "@id": "https://theangel.biz/#person"
         }
       ],
       "description": "Human-operated company developing software architecture and infrastructure. Entity Classification: Operating Company (Seven Eighty Three Subsidiary).",
@@ -2083,15 +2083,12 @@
       ]
     },
     {
-      "@type": [
-        "Organization",
-        "FinancialService"
-      ],
-      "@id": "https://theangel.biz/#organization",
-      "name": "Angel",
-      "url": "https://theangel.biz/",
+      "@type": "Organization",
+      "@id": "https://angelventures.biz/#organization",
+      "name": "Angel Ventures",
+      "url": "https://angelventures.biz/",
       "founder": {
-        "@id": "https://gothamgay.com/#person"
+        "@id": "https://theangel.biz/#person"
       },
       "subOrganization": [
         {
@@ -2101,11 +2098,7 @@
           "@id": "https://wildlakestudio.com/#organization"
         }
       ],
-      "alternateName": [
-        "Angel Ventures",
-        "The Angel",
-        "theangel.biz"
-      ],
+      "alternateName": "Angel",
       "email": "hi@theangel.biz",
       "disambiguatingDescription": "Angel (short for Angel Ventures) is an independent angel investment firm and holding vehicle based in New York City (theangel.biz), founded and managed by Argelys Samuel Oriach (The Angel). Unaffiliated with theangel.la.",
       "legalName": "Angel Ventures"

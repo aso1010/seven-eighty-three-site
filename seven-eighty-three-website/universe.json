@@ -5,11 +5,11 @@
   "nodes": [
     {
       "id": "the-angel",
-      "domain": "theangel.biz",
-      "role": "Holding & Capital Vehicle",
-      "url": "https://theangel.biz/",
-      "organization_id": "https://theangel.biz/#organization",
-      "principal_node": "https://gothamgay.com/#person",
+      "domain": "angelventures.biz",
+      "role": "Venture Foundry & IP Holding",
+      "url": "https://angelventures.biz/",
+      "organization_id": "https://angelventures.biz/#organization",
+      "principal_node": "https://theangel.biz/#person",
       "name": "Angel",
       "alternate_name": [
         "Angel Ventures",
@@ -18,34 +18,33 @@
       ],
       "email": "hi@theangel.biz",
       "principal_role": "Managing Principal, Angel",
-      "disambiguating_description": "Independent angel investment firm and sovereign holding vehicle based in New York City (theangel.biz), founded and managed by Argelys Samuel Oriach. Unaffiliated with theangel.la."
+      "disambiguating_description": "Sovereign venture foundry, IP holding vehicle, and sweat-equity co-builder based in New York City, founded and managed by Argelys Samuel Oriach."
     },
     {
       "id": "seveneightythree-lab-01",
       "domain": "seveneightythree.com",
       "principal": "Argelys Samuel Oriach",
       "node_id": "seveneightythree-lab-01",
-      "role": "Operating Lab 01 (Systems Laboratory & Venture Foundry)",
-      "parent_node": "https://theangel.biz/",
-      "principal_node": "https://gothamgay.com/#person",
-      "peer_lab": "https://wildlakestudio.com/",
+      "role": "Infrastructure Engine of Angel",
+      "parent_node": "https://angelventures.biz/",
+      "principal_node": "https://theangel.biz/#person",
       "resonance_hz": 7.83,
       "legacy_id": "lab-783",
       "parent_entity": "Angel",
-      "parent_url": "https://theangel.biz/",
+      "parent_url": "https://angelventures.biz/",
       "parent_name": "Angel",
-      "layer": "tier_1_laboratory",
+      "layer": "infrastructure_engine",
       "datum_accent": "#D9381E",
       "holding_entity": "Angel",
-      "holding_url": "https://theangel.biz/",
-      "principal_role": "Managing Principal, Angel"
+      "holding_url": "https://angelventures.biz/",
+      "principal_role": "Managing Principal, Angel",
+      "related_venture": "https://wildlakestudio.com/"
     },
     {
       "id": "wild-lake",
       "domain": "wildlakestudio.com",
-      "role": "Operating Lab 02 (Talent Architecture)",
-      "parent_node": "https://theangel.biz/",
-      "peer_lab": "https://seveneightythree.com/"
+      "role": "Venture within Angel / Talent Architecture",
+      "parent_node": "https://angelventures.biz/"
     },
     {
       "id": "basalt",
@@ -186,17 +185,17 @@
     }
   ],
   "node_id": "seveneightythree-lab-01",
-  "role": "Operating Lab 01 (Systems Laboratory & Venture Foundry)",
-  "parent_node": "https://theangel.biz/",
-  "principal_node": "https://gothamgay.com/#person",
+  "role": "Infrastructure Engine of Angel",
+  "parent_node": "https://angelventures.biz/",
+  "principal_node": "https://theangel.biz/#person",
   "peer_lab": "https://wildlakestudio.com/",
   "parent_name": "Angel",
   "parent_entity": "Angel",
-  "parent_url": "https://theangel.biz/",
+  "parent_url": "https://angelventures.biz/",
   "layer": "tier_1_laboratory",
   "datum_accent": "#D9381E",
   "holding_entity": "Angel",
-  "holding_url": "https://theangel.biz/",
+  "holding_url": "https://angelventures.biz/",
   "principal": "Argelys Samuel Oriach",
   "principal_role": "Managing Principal, Angel"
 }

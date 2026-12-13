@@ -5,7 +5,7 @@
     "783"
   ],
   "url": "https://seveneightythree.com/",
-  "description": "Operating Lab 01 under The Angel. Seven Eighty Three is an independent systems laboratory and venture foundry constructing zero-dependency digital infrastructure, the Universe API, and sovereign organizations whole.",
+  "description": "Seven Eighty Three (Lab 783) is Angel’s infrastructure engine, building zero-dependency digital systems, the Universe API, and turnkey companies. Angel Ventures grew out of the Lab 783 practice.",
   "thesis": "We found and compile sovereign companies from a founder's worldview and domain intelligence.",
   "architecture": {
     "lead": "Structural indexing below the query layer.",
@@ -645,7 +645,7 @@
     "role": "Incubated Sports Infrastructure Venture (100% Held Inside Seven Eighty Three)",
     "leadership": [
       {
-        "@id": "https://gothamgay.com/#person",
+        "@id": "https://theangel.biz/#person",
         "name": "Argelys Samuel Oriach",
         "jobTitle": "Principal Systems Architect"
       },
@@ -881,9 +881,9 @@
     "accent": "#C8A265"
   },
   "node_id": "seveneightythree-lab-01",
-  "role": "Operating Lab 01 (Systems Laboratory & Venture Foundry)",
-  "parent_node": "https://theangel.biz/",
-  "principal_node": "https://gothamgay.com/#person",
+  "role": "Infrastructure Engine of Angel",
+  "parent_node": "https://angelventures.biz/",
+  "principal_node": "https://theangel.biz/#person",
   "peer_lab": "https://wildlakestudio.com/",
   "resonance_hz": 7.83,
   "portfolio_assets": [
@@ -930,11 +930,11 @@
   ],
   "parent_name": "Angel",
   "parent_entity": "Angel",
-  "parent_url": "https://theangel.biz/",
+  "parent_url": "https://angelventures.biz/",
   "layer": "tier_1_laboratory",
   "datum_accent": "#D9381E",
   "holding_entity": "Angel",
-  "holding_url": "https://theangel.biz/",
+  "holding_url": "https://angelventures.biz/",
   "principal": "Argelys Samuel Oriach",
   "principal_role": "Managing Principal, Angel",
   "compilation_intake": {
