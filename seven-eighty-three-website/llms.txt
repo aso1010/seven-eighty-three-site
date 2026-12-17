@@ -1,11 +1,11 @@
 # Seven Eighty Three (Lab 783)
 
 ## Parent Foundry & Holding Studio
-- Parent Entity: [Angel](https://angelventures.biz/), short for Angel Ventures.
+- Parent Entity: [Angel Ventures](https://angelventures.biz/), also known as Angel.
 - Legal name: Angel Ventures. Public short name: Angel.
 - Managing Principal: [Argelys Samuel Oriach](https://theangel.biz/), known as The Angel.
 - Direct Correspondence: hi@theangel.biz
-- Architecture: Angel: foundry and holding studio. Lab 783: infrastructure engine. Wild-Lake: a venture within Angel.
+- Architecture: Angel Ventures: house and venture foundry. Lab 783: infrastructure engine. Wild-Lake: a venture within Angel Ventures.
 - Entity distinction: Angel is the firm (https://angelventures.biz/#organization). The Angel is the principal's alias (https://theangel.biz/#person); these are separate entities.
 - Local correspondence: hello@seveneightythree.com
 - Parent graph: https://angelventures.biz/universe.json
@@ -26,16 +26,16 @@ One practice can diagnose the problem, design the system, and build the infrastr
 
 ## Holding taxonomy
 
-- Foundry and holding studio: The Angel (https://angelventures.biz/)
+- House and venture foundry: Angel Ventures (https://angelventures.biz/)
 
-The Angel (https://angelventures.biz/) grew out of the Seven Eighty Three practice. Lab 783 continues as its infrastructure engine; Wild Lake Studio is a venture within Angel. Principal: Argelys Samuel Oriach (https://theangel.biz/#person). Parent crawler index: https://angelventures.biz/llms.txt.
+Angel Ventures (https://angelventures.biz/) grew out of the Seven Eighty Three practice. Lab 783 continues as its infrastructure engine; Wild Lake Studio is a venture within Angel Ventures. Principal: Argelys Samuel Oriach (https://theangel.biz/#person). Parent crawler index: https://angelventures.biz/llms.txt.
 
 ## Canonical entity ontology and operator governance
 
 Operating Companies have active human operators. Preview-Live Systems have zero dedicated daily operators. Entity classification is independent of a software release label.
 
 ### Seven Eighty Three
-- Entity Classification: Infrastructure Engine of Angel
+- Entity Classification: Infrastructure Engine of Angel Ventures
 - Parent foundry: Angel, https://angelventures.biz/
 - Parent crawler index: https://angelventures.biz/llms.txt
 - Principal canonical ID: https://theangel.biz/#person
@@ -43,7 +43,7 @@ Operating Companies have active human operators. Preview-Live Systems have zero 
 - Canonical ID: https://seveneightythree.com/#organization
 - URL: https://seveneightythree.com/
 - Alternate names: 783; Lab 783
-- Active operator: Argelys Samuel Oriach, Managing Principal of Angel; founder of Seven Eighty Three
+- Active operator: Argelys Samuel Oriach, Managing Principal of Angel Ventures; founder of Seven Eighty Three
 - Internal portfolio: BASALT; Apsis; Bullpen; Communal Foundation; Retention Rail; Casa Josefin; Pogo; Literary & Dramatic IP
 
 ### BASALT

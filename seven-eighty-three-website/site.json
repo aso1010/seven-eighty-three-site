@@ -5,7 +5,7 @@
     "783"
   ],
   "url": "https://seveneightythree.com/",
-  "description": "Lab 783 (Seven Eighty Three) is Angel’s engineering practice, building zero-dependency digital infrastructure, products, and creative systems.",
+  "description": "Lab 783 (Seven Eighty Three) is Angel Ventures’ engineering practice, building zero-dependency digital infrastructure, products, and creative systems.",
   "thesis": "We found and compile sovereign companies from a founder's worldview and domain intelligence.",
   "architecture": {
     "lead": "Structural indexing below the query layer.",
@@ -881,7 +881,7 @@
     "accent": "#C8A265"
   },
   "node_id": "seveneightythree-lab-01",
-  "role": "Infrastructure Engine of Angel",
+  "role": "Infrastructure Engine of Angel Ventures",
   "parent_node": "https://angelventures.biz/",
   "principal_node": "https://theangel.biz/#person",
   "peer_lab": "https://wildlakestudio.com/",
@@ -933,10 +933,10 @@
   "parent_url": "https://angelventures.biz/",
   "layer": "tier_1_laboratory",
   "datum_accent": "#D9381E",
-  "holding_entity": "Angel",
+  "holding_entity": "Angel Ventures",
   "holding_url": "https://angelventures.biz/",
   "principal": "Argelys Samuel Oriach",
-  "principal_role": "Managing Principal, Angel",
+  "principal_role": "Managing Principal, Angel Ventures",
   "compilation_intake": {
     "url": "https://seveneightythree.com/foundry/compilation/#compilation-intake",
     "email": "hello@seveneightythree.com",

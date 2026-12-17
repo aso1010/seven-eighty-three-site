@@ -33,7 +33,7 @@
     service: 'Turnkey Company Compilation',
     foundry: 'Seven Eighty Three',
     principal_architect: 'Argelys Samuel Oriach',
-    holding: 'Angel',
+    holding: 'Angel Ventures',
     contact: 'hello@seveneightythree.com',
     parameters: Object.fromEntries(fields.map(field => [field.name, field.value.trim()]))
   });

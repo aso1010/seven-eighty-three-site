@@ -10,22 +10,25 @@
       "url": "https://angelventures.biz/",
       "organization_id": "https://angelventures.biz/#organization",
       "principal_node": "https://theangel.biz/#person",
-      "name": "Angel",
+      "name": "Angel Ventures",
       "alternate_name": [
         "Angel Ventures",
         "The Angel",
         "theangel.biz"
       ],
       "email": "hi@theangel.biz",
-      "principal_role": "Managing Principal, Angel",
-      "disambiguating_description": "Sovereign venture foundry, IP holding vehicle, and sweat-equity co-builder based in New York City, founded and managed by Argelys Samuel Oriach."
+      "principal_role": "Managing Principal, Angel Ventures",
+      "disambiguating_description": "Sovereign venture foundry, IP holding vehicle, and sweat-equity co-builder based in New York City, founded and managed by Argelys Samuel Oriach.",
+      "alternateName": "Angel",
+      "description": "Angel Ventures, also known as Angel, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club.",
+      "disambiguatingDescription": "Angel Ventures is the company name; Angel is its short name. The practice is based at angelventures.biz. The Angel is the personal identity of founder Argelys Samuel Oriach at theangel.biz."
     },
     {
       "id": "seveneightythree-lab-01",
       "domain": "seveneightythree.com",
       "principal": "Argelys Samuel Oriach",
       "node_id": "seveneightythree-lab-01",
-      "role": "Infrastructure Engine of Angel",
+      "role": "Infrastructure Engine of Angel Ventures",
       "parent_node": "https://angelventures.biz/",
       "principal_node": "https://theangel.biz/#person",
       "resonance_hz": 7.83,
@@ -35,9 +38,9 @@
       "parent_name": "Angel",
       "layer": "infrastructure_engine",
       "datum_accent": "#D9381E",
-      "holding_entity": "Angel",
+      "holding_entity": "Angel Ventures",
       "holding_url": "https://angelventures.biz/",
-      "principal_role": "Managing Principal, Angel",
+      "principal_role": "Managing Principal, Angel Ventures",
       "related_venture": "https://wildlakestudio.com/"
     },
     {
@@ -185,7 +188,7 @@
     }
   ],
   "node_id": "seveneightythree-lab-01",
-  "role": "Infrastructure Engine of Angel",
+  "role": "Infrastructure Engine of Angel Ventures",
   "parent_node": "https://angelventures.biz/",
   "principal_node": "https://theangel.biz/#person",
   "peer_lab": "https://wildlakestudio.com/",
@@ -194,8 +197,8 @@
   "parent_url": "https://angelventures.biz/",
   "layer": "tier_1_laboratory",
   "datum_accent": "#D9381E",
-  "holding_entity": "Angel",
+  "holding_entity": "Angel Ventures",
   "holding_url": "https://angelventures.biz/",
   "principal": "Argelys Samuel Oriach",
-  "principal_role": "Managing Principal, Angel"
+  "principal_role": "Managing Principal, Angel Ventures"
 }
