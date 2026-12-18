@@ -14,9 +14,9 @@
   },
   "founder": {
     "name": "Argelys Samuel Oriach",
-    "role": "Managing Principal, The Angel",
+    "role": "Foundry Architect, The Angel",
     "url": "https://gothamgay.com/",
-    "jobTitle": "Managing Principal"
+    "jobTitle": "Foundry Architect"
   },
   "contact": {
     "email": "hello@seveneightythree.com",
@@ -648,12 +648,14 @@
         "@id": "https://theangel.biz/#person",
         "name": "Argelys Samuel Oriach",
         "jobTitle": [
-          "Managing Principal and Chief Systems Architect",
+          "Foundry Architect",
+          "Systems Architect",
+          "Product Engineer",
           "Artist",
           "Writer",
           "Advisor"
         ],
-        "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and systems architect. He is the founder, Managing Principal, and Chief Systems Architect of Angel Ventures (Angel), a house and venture foundry that builds and owns original systems, software, and standalone ventures. The Angel is his personal identity.",
+        "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. He founded Angel Ventures, a house and venture foundry that builds and owns its original work. The Angel is his personal identity.",
         "worksFor": {
           "@id": "https://angelventures.biz/#organization"
         }
@@ -945,7 +947,7 @@
   "holding_entity": "Angel Ventures",
   "holding_url": "https://angelventures.biz/",
   "principal": "Argelys Samuel Oriach",
-  "principal_role": "Managing Principal, Angel Ventures",
+  "principal_role": "Foundry Architect, Angel Ventures",
   "compilation_intake": {
     "url": "https://seveneightythree.com/foundry/compilation/#compilation-intake",
     "email": "hello@seveneightythree.com",

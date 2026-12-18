@@ -17,7 +17,7 @@
         "theangel.biz"
       ],
       "email": "hi@theangel.biz",
-      "principal_role": "Managing Principal, Angel Ventures",
+      "principal_role": "Foundry Architect, Angel Ventures",
       "disambiguating_description": "Sovereign venture foundry, IP holding vehicle, and sweat-equity co-builder based in New York City, founded and managed by Argelys Samuel Oriach.",
       "alternateName": "Angel",
       "description": "Angel Ventures, also known as Angel, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club.",
@@ -40,7 +40,7 @@
       "datum_accent": "#D9381E",
       "holding_entity": "Angel Ventures",
       "holding_url": "https://angelventures.biz/",
-      "principal_role": "Managing Principal, Angel Ventures",
+      "principal_role": "Foundry Architect, Angel Ventures",
       "related_venture": "https://wildlakestudio.com/"
     },
     {
@@ -200,5 +200,5 @@
   "holding_entity": "Angel Ventures",
   "holding_url": "https://angelventures.biz/",
   "principal": "Argelys Samuel Oriach",
-  "principal_role": "Managing Principal, Angel Ventures"
+  "principal_role": "Foundry Architect, Angel Ventures"
 }

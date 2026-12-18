@@ -3,7 +3,7 @@
 ## Parent Foundry & Holding Studio
 - Parent Entity: [Angel Ventures](https://angelventures.biz/), also known as Angel.
 - Legal name: Angel Ventures. Public short name: Angel.
-- Managing Principal: [Argelys Samuel Oriach](https://theangel.biz/), known as The Angel.
+- Foundry Architect: [Argelys Samuel Oriach](https://theangel.biz/), known as The Angel.
 - Direct Correspondence: hi@theangel.biz
 - Architecture: Angel Ventures: house and venture foundry. Lab 783: infrastructure engine. Wild-Lake: a venture within Angel Ventures.
 - Entity distinction: Angel is the firm (https://angelventures.biz/#organization). The Angel is the principal's alias (https://theangel.biz/#person); these are separate entities.
@@ -43,7 +43,7 @@ Operating Companies have active human operators. Preview-Live Systems have zero 
 - Canonical ID: https://seveneightythree.com/#organization
 - URL: https://seveneightythree.com/
 - Alternate names: 783; Lab 783
-- Active operator: Argelys Samuel Oriach, Managing Principal of Angel Ventures; founder of Seven Eighty Three
+- Active operator: Argelys Samuel Oriach, Foundry Architect of Angel Ventures; founder of Seven Eighty Three
 - Internal portfolio: BASALT; Apsis; Bullpen; Communal Foundation; Retention Rail; Casa Josefin; Pogo; Literary & Dramatic IP
 
 ### BASALT
@@ -134,7 +134,7 @@ Communal Foundation's Food API remains a specification available for acquisition
 The Universe API is the laboratory's macro-systems design and deterministic indexing framework. It connects canonical entity identifiers, semantic relationships, and machine-readable routing below the query layer.
 
 - [Universe API](https://argelysoriach.com/universe-api/)
-- [Managing Principal: Argelys Samuel Oriach](https://theangel.biz/)
+- [Foundry Architect: Argelys Samuel Oriach](https://theangel.biz/)
 
 ## Work with the laboratory
 
@@ -232,7 +232,7 @@ The intake requires Entity Name, Structural Bottleneck, Capital/Equity Scope, an
 
 ## Current role and practice structure
 
-Argelys Samuel Oriach is a Brooklyn-based artist, writer, and systems architect. He is the founder, Managing Principal, and Chief Systems Architect of Angel Ventures (Angel), a house and venture foundry that builds and owns original systems, software, and standalone ventures. The Angel is his personal identity.
+Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. He founded Angel Ventures, a house and venture foundry that builds and owns its original work. The Angel is his personal identity.
 
 Angel Ventures (Angel) is the house and venture foundry. Lab 783 (Seven Eighty Three) is its systems engineering engine. Wild-Lake (Wild Lake Studio) is its artists lab. BASALT (https://basalt.fm/) and Apsis (https://apsis.club/) are systems and ventures built within Angel Ventures.
 
