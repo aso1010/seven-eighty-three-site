@@ -650,15 +650,13 @@
         "jobTitle": [
           "Foundry Architect",
           "Systems Architect",
-          "Product Engineer",
-          "Artist",
-          "Writer",
-          "Advisor"
+          "Product Engineer"
         ],
-        "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. He founded Angel Ventures, a house and venture foundry that builds and owns its original work. The Angel is his personal identity.",
+        "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. The Angel is his personal identity.",
         "worksFor": {
           "@id": "https://angelventures.biz/#organization"
-        }
+        },
+        "url": "https://theangel.biz/"
       },
       {
         "@type": "Person",
@@ -940,7 +938,7 @@
     }
   ],
   "parent_name": "Angel",
-  "parent_entity": "Angel",
+  "parent_entity": "Angel Ventures",
   "parent_url": "https://angelventures.biz/",
   "layer": "tier_1_laboratory",
   "datum_accent": "#D9381E",

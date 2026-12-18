@@ -94,14 +94,11 @@
       "@type": "Person",
       "@id": "https://theangel.biz/#person",
       "name": "Argelys Samuel Oriach",
-      "url": "https://gothamgay.com/",
+      "url": "https://theangel.biz/",
       "jobTitle": [
         "Foundry Architect",
         "Systems Architect",
-        "Product Engineer",
-        "Artist",
-        "Writer",
-        "Advisor"
+        "Product Engineer"
       ],
       "subjectOf": {
         "@id": "https://seveneightythree.com/structure/#webpage"
@@ -120,7 +117,7 @@
       "sameAs": [
         "https://argelysoriach.com/"
       ],
-      "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. He founded Angel Ventures, a house and venture foundry that builds and owns its original work. The Angel is his personal identity."
+      "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. The Angel is his personal identity."
     },
     {
       "@type": "WebSite",
@@ -2106,7 +2103,7 @@
       ],
       "alternateName": "Angel",
       "email": "hi@theangel.biz",
-      "disambiguatingDescription": "Angel Ventures is the company name; Angel is its short name. The practice is based at angelventures.biz. The Angel is the personal identity of founder Argelys Samuel Oriach at theangel.biz.",
+      "disambiguatingDescription": "Angel Ventures is the company name; Angel is its short name. The Angel is founder Argelys Samuel Oriach’s personal identity at theangel.biz. The practice is based at angelventures.biz.",
       "legalName": "Angel Ventures",
       "description": "Angel Ventures, also known as Angel, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club."
     },
