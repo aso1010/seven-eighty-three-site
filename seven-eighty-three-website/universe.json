@@ -9,38 +9,34 @@
       "role": "Venture Foundry & IP Holding",
       "url": "https://angelventures.biz/",
       "organization_id": "https://angelventures.biz/#organization",
-      "principal_node": "https://theangel.biz/#person",
-      "name": "Angel Ventures",
-      "alternate_name": [
-        "Angel Ventures",
-        "The Angel",
-        "theangel.biz"
-      ],
+      "principal_node": "https://argelysoriach.com/#person",
+      "name": "Angel",
+      "alternate_name": "Angel Ventures",
       "email": "hi@theangel.biz",
-      "principal_role": "Foundry Architect, Angel Ventures",
+      "principal_role": "Foundry Architect at Angel",
       "disambiguating_description": "Sovereign venture foundry, IP holding vehicle, and sweat-equity co-builder based in New York City, founded and managed by Argelys Samuel Oriach.",
       "alternateName": "Angel",
-      "description": "Angel Ventures, also known as Angel, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club.",
-      "disambiguatingDescription": "Angel Ventures is the company name; Angel is its short name. The practice is based at angelventures.biz. The Angel is the personal identity of founder Argelys Samuel Oriach at theangel.biz."
+      "description": "Angel, also known as Angel Ventures, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club.",
+      "disambiguatingDescription": "Angel is the official company name; Angel Ventures is its longhand. The practice is based at angelventures.biz. Argelys Samuel Oriach’s personal website is argelysoriach.com."
     },
     {
       "id": "seveneightythree-lab-01",
       "domain": "seveneightythree.com",
       "principal": "Argelys Samuel Oriach",
       "node_id": "seveneightythree-lab-01",
-      "role": "Infrastructure Engine of Angel Ventures",
+      "role": "Infrastructure Engine of Angel",
       "parent_node": "https://angelventures.biz/",
-      "principal_node": "https://theangel.biz/#person",
+      "principal_node": "https://argelysoriach.com/#person",
       "resonance_hz": 7.83,
       "legacy_id": "lab-783",
-      "parent_entity": "Angel Ventures",
+      "parent_entity": "Angel",
       "parent_url": "https://angelventures.biz/",
       "parent_name": "Angel",
       "layer": "infrastructure_engine",
       "datum_accent": "#D9381E",
-      "holding_entity": "Angel Ventures",
+      "holding_entity": "Angel",
       "holding_url": "https://angelventures.biz/",
-      "principal_role": "Foundry Architect, Angel Ventures",
+      "principal_role": "Foundry Architect at Angel",
       "related_venture": "https://wildlakestudio.com/"
     },
     {
@@ -61,10 +57,10 @@
     },
     {
       "id": "retention-rail",
-      "domain": "theangel.biz",
+      "domain": "argelysoriach.com",
       "parent_node": "https://seveneightythree.com/",
-      "url": "https://theangel.biz/#retention-rail",
-      "organization_id": "https://theangel.biz/#retention-rail",
+      "url": "https://argelysoriach.com/#retention-rail",
+      "organization_id": "https://argelysoriach.com/#retention-rail",
       "legacy_domain": "retentionrail.io"
     },
     {
@@ -75,9 +71,9 @@
     {
       "id": "casa-josefin-01",
       "resonance_hz": 7.83,
-      "domain": "theangel.biz",
-      "canonical_url": "https://theangel.biz/#casa-josefin",
-      "organization_id": "https://theangel.biz/#casa-josefin",
+      "domain": "argelysoriach.com",
+      "canonical_url": "https://argelysoriach.com/#casa-josefin",
+      "organization_id": "https://argelysoriach.com/#casa-josefin",
       "classification": "Culinary Publishing House & Domestic Archive",
       "principal": "Josefin Oriach",
       "parent": "seveneightythree.com",
@@ -115,7 +111,7 @@
       "coordinate_token": "#F5F2EB",
       "datum_marker": "#8C3B2B",
       "parent_node": "https://seveneightythree.com/",
-      "url": "https://theangel.biz/#casa-josefin",
+      "url": "https://argelysoriach.com/#casa-josefin",
       "legacy_domain": "casajosefin.com"
     },
     {
@@ -188,17 +184,17 @@
     }
   ],
   "node_id": "seveneightythree-lab-01",
-  "role": "Infrastructure Engine of Angel Ventures",
+  "role": "Infrastructure Engine of Angel",
   "parent_node": "https://angelventures.biz/",
-  "principal_node": "https://theangel.biz/#person",
+  "principal_node": "https://argelysoriach.com/#person",
   "peer_lab": "https://wildlakestudio.com/",
   "parent_name": "Angel",
-  "parent_entity": "Angel Ventures",
+  "parent_entity": "Angel",
   "parent_url": "https://angelventures.biz/",
   "layer": "tier_1_laboratory",
   "datum_accent": "#D9381E",
-  "holding_entity": "Angel Ventures",
+  "holding_entity": "Angel",
   "holding_url": "https://angelventures.biz/",
   "principal": "Argelys Samuel Oriach",
-  "principal_role": "Foundry Architect, Angel Ventures"
+  "principal_role": "Foundry Architect at Angel"
 }

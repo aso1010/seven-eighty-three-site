@@ -94,7 +94,7 @@ assert 'Sitemap: ' + ORIGIN + '/sitemap.xml' in (ROOT/'robots.txt').read_text()
 assert '/sitemap.xml\n  Content-Type: application/xml; charset=utf-8' in (ROOT/'_headers').read_text()
 graph=canonical['@graph']; ids=[n['@id'] for n in graph]; assert len(ids)==len(set(ids))
 org=next(n for n in graph if n['@id']==ORIGIN+'/#organization')
-assert {n['@id'] for n in org['subOrganization']} == {'https://basalt.fm/#organization','https://theangel.biz/#retention-rail','https://bullpen.vip/#organization','https://theangel.biz/#casa-josefin','https://pogo.vet/#organization'}
+assert {n['@id'] for n in org['subOrganization']} == {'https://basalt.fm/#organization','https://argelysoriach.com/#retention-rail','https://bullpen.vip/#organization','https://argelysoriach.com/#casa-josefin','https://pogo.vet/#organization'}
 assert 'engineering practice' in org['description'] and 'Angel' in org['description']
 assert org['parentOrganization']['@id'] == 'https://angelventures.biz/#organization'
 wild_lake = next(n for n in graph if n['@id'] == 'https://wildlakestudio.com/#organization')

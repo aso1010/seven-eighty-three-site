@@ -5,7 +5,7 @@
     "783"
   ],
   "url": "https://seveneightythree.com/",
-  "description": "Lab 783 (Seven Eighty Three) is Angel Ventures’ engineering practice, building zero-dependency digital infrastructure, products, and creative systems.",
+  "description": "Lab 783 (Seven Eighty Three) is Angel’ engineering practice, building zero-dependency digital infrastructure, products, and creative systems.",
   "thesis": "We found and compile sovereign companies from a founder's worldview and domain intelligence.",
   "architecture": {
     "lead": "Structural indexing below the query layer.",
@@ -14,7 +14,7 @@
   },
   "founder": {
     "name": "Argelys Samuel Oriach",
-    "role": "Foundry Architect, The Angel",
+    "role": "Foundry Architect, Argelys Samuel Oriach",
     "url": "https://gothamgay.com/",
     "jobTitle": "Foundry Architect"
   },
@@ -74,13 +74,13 @@
       "name": "Wild Lake Studio",
       "url": "https://wildlakestudio.com/",
       "role": "Peer operating lab",
-      "status": "Operating Lab 02 // The Angel. Not for sale.",
+      "status": "Operating Lab 02 // Argelys Samuel Oriach. Not for sale.",
       "description": "Sovereign A&R, artist development, mentorship, and infrastructure for an independent creative career."
     },
     {
       "id": "casa-josefin",
       "name": "Casa Josefin",
-      "url": "https://theangel.biz/#casa-josefin",
+      "url": "https://argelysoriach.com/#casa-josefin",
       "role": "Culinary publishing house & domestic archive",
       "status": "Principal: Josefin Oriach. Apsis rail (0.0% take rate).",
       "description": "The Table. The Page. The House."
@@ -492,13 +492,13 @@
       "name": "Wild Lake Studio",
       "url": "https://wildlakestudio.com/",
       "role": "Peer operating lab",
-      "status": "Operating Lab 02 // The Angel. Not for sale.",
+      "status": "Operating Lab 02 // Argelys Samuel Oriach. Not for sale.",
       "description": "Sovereign A&R, artist development, mentorship, and infrastructure for an independent creative career."
     },
     {
       "id": "casa-josefin",
       "name": "Casa Josefin",
-      "url": "https://theangel.biz/#casa-josefin",
+      "url": "https://argelysoriach.com/#casa-josefin",
       "role": "Culinary publishing house & domestic archive",
       "status": "Principal: Josefin Oriach. Apsis rail (0.0% take rate).",
       "description": "The Table. The Page. The House."
@@ -645,18 +645,18 @@
     "role": "Incubated Sports Infrastructure Venture (100% Held Inside Seven Eighty Three)",
     "leadership": [
       {
-        "@id": "https://theangel.biz/#person",
+        "@id": "https://argelysoriach.com/#person",
         "name": "Argelys Samuel Oriach",
         "jobTitle": [
           "Foundry Architect",
           "Systems Architect",
           "Product Engineer"
         ],
-        "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. The Angel is his personal identity.",
+        "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect at Angel, also known as Angel Ventures, a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen.",
         "worksFor": {
           "@id": "https://angelventures.biz/#organization"
         },
-        "url": "https://theangel.biz/"
+        "url": "https://argelysoriach.com/"
       },
       {
         "@type": "Person",
@@ -796,8 +796,8 @@
     "id": "casa-josefin-01",
     "resonance_hz": 7.83,
     "domain": "casajosefin.com",
-    "canonical_url": "https://theangel.biz/#casa-josefin",
-    "organization_id": "https://theangel.biz/#casa-josefin",
+    "canonical_url": "https://argelysoriach.com/#casa-josefin",
+    "organization_id": "https://argelysoriach.com/#casa-josefin",
     "classification": "Culinary Publishing House & Domestic Archive",
     "principal": "Josefin Oriach",
     "parent": "seveneightythree.com",
@@ -890,9 +890,9 @@
     "accent": "#C8A265"
   },
   "node_id": "seveneightythree-lab-01",
-  "role": "Infrastructure Engine of Angel Ventures",
+  "role": "Infrastructure Engine of Angel",
   "parent_node": "https://angelventures.biz/",
-  "principal_node": "https://theangel.biz/#person",
+  "principal_node": "https://argelysoriach.com/#person",
   "peer_lab": "https://wildlakestudio.com/",
   "resonance_hz": 7.83,
   "portfolio_assets": [
@@ -917,14 +917,14 @@
       "url": "https://communalfoundation.org/"
     },
     {
-      "@id": "https://theangel.biz/#retention-rail",
+      "@id": "https://argelysoriach.com/#retention-rail",
       "name": "Retention Rail",
-      "url": "https://theangel.biz/#retention-rail"
+      "url": "https://argelysoriach.com/#retention-rail"
     },
     {
-      "@id": "https://theangel.biz/#casa-josefin",
+      "@id": "https://argelysoriach.com/#casa-josefin",
       "name": "Casa Josefin",
-      "url": "https://theangel.biz/#casa-josefin"
+      "url": "https://argelysoriach.com/#casa-josefin"
     },
     {
       "@id": "https://pogo.vet/#organization",
@@ -938,14 +938,14 @@
     }
   ],
   "parent_name": "Angel",
-  "parent_entity": "Angel Ventures",
+  "parent_entity": "Angel",
   "parent_url": "https://angelventures.biz/",
   "layer": "tier_1_laboratory",
   "datum_accent": "#D9381E",
-  "holding_entity": "Angel Ventures",
+  "holding_entity": "Angel",
   "holding_url": "https://angelventures.biz/",
   "principal": "Argelys Samuel Oriach",
-  "principal_role": "Foundry Architect, Angel Ventures",
+  "principal_role": "Foundry Architect at Angel",
   "compilation_intake": {
     "url": "https://seveneightythree.com/foundry/compilation/#compilation-intake",
     "email": "hello@seveneightythree.com",

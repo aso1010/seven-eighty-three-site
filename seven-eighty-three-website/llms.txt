@@ -1,12 +1,12 @@
 # Seven Eighty Three (Lab 783)
 
 ## Parent Foundry & Holding Studio
-- Parent Entity: [Angel Ventures](https://angelventures.biz/), also known as Angel.
-- Legal name: Angel Ventures. Public short name: Angel.
-- Foundry Architect: [Argelys Samuel Oriach](https://theangel.biz/), known as The Angel.
+- Parent Entity: [Angel](https://angelventures.biz/), also known as Angel Ventures.
+- Legal name: Angel. Longhand: Angel Ventures.
+- Foundry Architect: [Argelys Samuel Oriach](https://argelysoriach.com/).
 - Direct Correspondence: hi@theangel.biz
-- Architecture: Angel Ventures: house and venture foundry. Lab 783: infrastructure engine. Wild-Lake: a venture within Angel Ventures.
-- Entity distinction: Angel is the firm (https://angelventures.biz/#organization). The Angel is the principal's alias (https://theangel.biz/#person); these are separate entities.
+- Architecture: Angel: house and venture foundry. Lab 783: infrastructure engine. Wild-Lake: a venture within Angel.
+- Entity distinction: Angel is the firm (https://angelventures.biz/#organization). Argelys Samuel Oriach is the principal's alias (https://argelysoriach.com/#person); these are separate entities.
 - Local correspondence: hello@seveneightythree.com
 - Parent graph: https://angelventures.biz/universe.json
 - Laboratory index: https://seveneightythree.com/llms.txt
@@ -26,24 +26,24 @@ One practice can diagnose the problem, design the system, and build the infrastr
 
 ## Holding taxonomy
 
-- House and venture foundry: Angel Ventures (https://angelventures.biz/)
+- House and venture foundry: Angel (https://angelventures.biz/)
 
-Angel Ventures (https://angelventures.biz/) grew out of the Seven Eighty Three practice. Lab 783 continues as its infrastructure engine; Wild Lake Studio is a venture within Angel Ventures. Principal: Argelys Samuel Oriach (https://theangel.biz/#person). Parent crawler index: https://angelventures.biz/llms.txt.
+Angel (https://angelventures.biz/) grew out of the Seven Eighty Three practice. Lab 783 continues as its infrastructure engine; Wild Lake Studio is a venture within Angel. Principal: Argelys Samuel Oriach (https://argelysoriach.com/#person). Parent crawler index: https://angelventures.biz/llms.txt.
 
 ## Canonical entity ontology and operator governance
 
 Operating Companies have active human operators. Preview-Live Systems have zero dedicated daily operators. Entity classification is independent of a software release label.
 
 ### Seven Eighty Three
-- Entity Classification: Infrastructure Engine of Angel Ventures
+- Entity Classification: Infrastructure Engine of Angel
 - Parent foundry: Angel, https://angelventures.biz/
 - Parent crawler index: https://angelventures.biz/llms.txt
-- Principal canonical ID: https://theangel.biz/#person
+- Principal canonical ID: https://argelysoriach.com/#person
 - Peer lab: Wild Lake Studio, https://wildlakestudio.com/
 - Canonical ID: https://seveneightythree.com/#organization
 - URL: https://seveneightythree.com/
 - Alternate names: 783; Lab 783
-- Active operator: Argelys Samuel Oriach, Foundry Architect at Angel Ventures; founder of Seven Eighty Three
+- Active operator: Argelys Samuel Oriach, Foundry Architect at Angel; founder of Seven Eighty Three
 - Internal portfolio: BASALT; Apsis; Bullpen; Communal Foundation; Retention Rail; Casa Josefin; Pogo; Literary & Dramatic IP
 
 ### BASALT
@@ -54,7 +54,7 @@ Operating Companies have active human operators. Preview-Live Systems have zero 
 - Active operator: Argelys Samuel Oriach, Founder & Principal Systems Architect
 - Software: https://basalt.fm/#software
 - Software provider: https://basalt.fm/#organization
-- Software creator: https://theangel.biz/#person
+- Software creator: https://argelysoriach.com/#person
 - Release provenance: https://basalt.fm/spec#provenance
 
 ### Retention Rail
@@ -125,8 +125,8 @@ Communal Foundation's Food API remains a specification available for acquisition
 
 ### Canonical cross-links
 - Parent governance and crawler index: https://seveneightythree.com/llms.txt
-- Principal: https://theangel.biz/
-- Principal entity: https://theangel.biz/#person
+- Principal: https://argelysoriach.com/
+- Principal entity: https://argelysoriach.com/#person
 - Full entity graph: https://seveneightythree.com/schema.json
 
 ## Universe API
@@ -134,7 +134,7 @@ Communal Foundation's Food API remains a specification available for acquisition
 The Universe API is the laboratory's macro-systems design and deterministic indexing framework. It connects canonical entity identifiers, semantic relationships, and machine-readable routing below the query layer.
 
 - [Universe API](https://argelysoriach.com/universe-api/)
-- [Foundry Architect: Argelys Samuel Oriach](https://theangel.biz/)
+- [Foundry Architect: Argelys Samuel Oriach](https://argelysoriach.com/)
 
 ## Work with the laboratory
 
@@ -150,7 +150,7 @@ The intake requires Entity Name, Structural Bottleneck, Capital/Equity Scope, an
 
 - Page: https://seveneightythree.com/foundry/compilation/
 - Parent Foundry: Seven Eighty Three (Lab 783), https://seveneightythree.com/
-- Principal Architect: Argelys Samuel Oriach, https://argelysoriach.com/; canonical Person ID https://theangel.biz/#person
+- Principal Architect: Argelys Samuel Oriach, https://argelysoriach.com/; canonical Person ID https://argelysoriach.com/#person
 - Holding: Angel, https://angelventures.biz/
 - Seven Eighty Three compiles raw problems into complete, margin-positive companies. Principals and institutions bring a core thesis, operational bottleneck, or market need and receive a finished, load-bearing entity.
 - Core outputs: Zero-Dependency Production Software; Baked-In Unit Economics; Governance & Discovery Infrastructure.
@@ -211,10 +211,10 @@ The intake requires Entity Name, Structural Bottleneck, Capital/Equity Scope, an
 - The House: https://casajosefin.com/house.html. CJ-H-001: Manual 001; domestic order, spatial reset, pantry architecture, and non-toxic material care.
 - Parent registry: https://seveneightythree.com/universe.json
 - Parent crawler index: https://seveneightythree.com/llms.txt
-- Architecture principal: https://theangel.biz/
+- Architecture principal: https://argelysoriach.com/
 
 ## Registry layer
-- Parent entity: The Angel
+- Parent entity: Argelys Samuel Oriach
 - Parent URL: https://angelventures.biz/
 - Layer: tier_1_laboratory
 - Datum accent: #D9381E
@@ -232,8 +232,8 @@ The intake requires Entity Name, Structural Bottleneck, Capital/Equity Scope, an
 
 ## Current role and practice structure
 
-Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. He founded Angel Ventures, a house and venture foundry that builds and owns its original work. The Angel is his personal identity.
+Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel, also known as Angel Ventures. He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. He founded Angel, a house and venture foundry that builds and owns its original work.
 
-Angel Ventures (Angel) is the house and venture foundry. Lab 783 (Seven Eighty Three) is its systems engineering engine. Wild-Lake (Wild Lake Studio) is its artists lab. BASALT (https://basalt.fm/) and Apsis (https://apsis.club/) are systems and ventures built within Angel Ventures.
+Angel, also known as Angel Ventures is the house and venture foundry. Lab 783 (Seven Eighty Three) is its systems engineering engine. Wild-Lake (Wild Lake Studio) is its artists lab. BASALT (https://basalt.fm/) and Apsis (https://apsis.club/) are systems and ventures built within Angel.
 
-Canonical biography: https://theangel.biz/#bio . Canonical practice: https://angelventures.biz/ .
+Canonical biography: https://argelysoriach.com/#bio . Canonical practice: https://angelventures.biz/ .

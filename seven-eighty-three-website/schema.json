@@ -7,9 +7,9 @@
       "name": "Seven Eighty Three",
       "alternateName": "Lab 783",
       "url": "https://seveneightythree.com/",
-      "description": "Lab 783 (Seven Eighty Three) is Angel Ventures’ engineering practice, building zero-dependency digital infrastructure, products, and creative systems.",
+      "description": "Lab 783 (Seven Eighty Three) is Angel’ engineering practice, building zero-dependency digital infrastructure, products, and creative systems.",
       "founder": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "email": "hello@seveneightythree.com",
       "foundingDate": "2026-09",
@@ -18,13 +18,13 @@
           "@id": "https://basalt.fm/#organization"
         },
         {
-          "@id": "https://theangel.biz/#retention-rail"
+          "@id": "https://argelysoriach.com/#retention-rail"
         },
         {
           "@id": "https://bullpen.vip/#organization"
         },
         {
-          "@id": "https://theangel.biz/#casa-josefin"
+          "@id": "https://argelysoriach.com/#casa-josefin"
         },
         {
           "@id": "https://pogo.vet/#organization"
@@ -55,10 +55,10 @@
           "@id": "https://communalfoundation.org/#organization"
         },
         {
-          "@id": "https://theangel.biz/#retention-rail"
+          "@id": "https://argelysoriach.com/#retention-rail"
         },
         {
-          "@id": "https://theangel.biz/#casa-josefin"
+          "@id": "https://argelysoriach.com/#casa-josefin"
         },
         {
           "@id": "https://pogo.vet/#organization"
@@ -92,9 +92,9 @@
     },
     {
       "@type": "Person",
-      "@id": "https://theangel.biz/#person",
+      "@id": "https://argelysoriach.com/#person",
       "name": "Argelys Samuel Oriach",
-      "url": "https://theangel.biz/",
+      "url": "https://argelysoriach.com/",
       "jobTitle": [
         "Foundry Architect",
         "Systems Architect",
@@ -110,21 +110,20 @@
         "@id": "https://angelventures.biz/#organization"
       },
       "alternateName": [
-        "The Angel",
         "Sam Oriach",
         "Argelys Oriach"
       ],
       "sameAs": [
         "https://argelysoriach.com/"
       ],
-      "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect at Angel Ventures (Angel). He works as a systems architect and product engineer, taking original systems, software, and ventures from concept to deployment. The Angel is his personal identity."
+      "description": "Argelys Samuel Oriach is a Brooklyn-based artist, writer, systems architect, and mental health advocate. He is the founder and Foundry Architect at Angel, also known as Angel Ventures, a house and venture foundry that builds and owns original systems, software, and standalone ventures. He constructs language for the room, page, stage, and screen."
     },
     {
       "@type": "WebSite",
       "@id": "https://seveneightythree.com/#website",
       "url": "https://seveneightythree.com/",
       "name": "Seven Eighty Three",
-      "description": "Lab 783 (Seven Eighty Three) is Angel Ventures’ engineering practice, building zero-dependency digital infrastructure, products, and creative systems.",
+      "description": "Lab 783 (Seven Eighty Three) is Angel’ engineering practice, building zero-dependency digital infrastructure, products, and creative systems.",
       "publisher": {
         "@id": "https://seveneightythree.com/#organization"
       },
@@ -142,12 +141,12 @@
       "sameAs": [
         "https://wild-lake.org/"
       ],
-      "description": "Wild Lake Studio (Wild-Lake) is a venture within Angel Ventures providing artistic direction, talent architecture, sovereign A&R, and artist development.",
+      "description": "Wild Lake Studio (Wild-Lake) is a venture within Angel providing artistic direction, talent architecture, sovereign A&R, and artist development.",
       "parentOrganization": {
         "@id": "https://angelventures.biz/#organization"
       },
       "founder": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "subjectOf": {
         "@id": "https://seveneightythree.com/structure/#webpage"
@@ -173,7 +172,7 @@
       "description": "The Universe API is a macro-systems architecture and deterministic indexing framework operating below the query layer to govern structural indexing and deterministic data flow.",
       "url": "https://argelysoriach.com/universe-api/",
       "creator": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "subjectOf": {
         "@id": "https://pointzero.systems/#website"
@@ -229,9 +228,9 @@
     },
     {
       "@type": "Organization",
-      "@id": "https://theangel.biz/#website",
+      "@id": "https://argelysoriach.com/#website",
       "url": "https://angelventures.biz/",
-      "name": "Angel Ventures",
+      "name": "Angel",
       "about": {
         "@id": "https://angelventures.biz/#organization"
       },
@@ -239,8 +238,8 @@
         "@id": "https://angelventures.biz/#organization"
       },
       "alternateName": "Angel",
-      "description": "Angel Ventures, also known as Angel, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club.",
-      "disambiguatingDescription": "Angel Ventures is the company name; Angel is its short name. The practice is based at angelventures.biz. The Angel is the personal identity of founder Argelys Samuel Oriach at theangel.biz."
+      "description": "Angel, also known as Angel Ventures, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club.",
+      "disambiguatingDescription": "Angel is the official company name; Angel Ventures is its longhand. The practice is based at angelventures.biz. Argelys Samuel Oriach’s personal website is argelysoriach.com."
     },
     {
       "@type": "WebSite",
@@ -308,7 +307,7 @@
       "url": "https://seveneightythree.com/case-study/",
       "description": "Lab 783 documented as its own first client. A production case study of static architecture, Fibonacci geometry, native browser interactions, and canonical entity indexing.",
       "author": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "publisher": {
         "@id": "https://seveneightythree.com/#organization"
@@ -349,7 +348,7 @@
       "name": "This Is Not a Love Story (Yankees)",
       "url": "https://thisisnotalovestory.net/",
       "author": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       }
     },
     {
@@ -363,10 +362,10 @@
         "@id": "https://basalt.fm/#organization"
       },
       "author": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "creator": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "sourceOrganization": {
         "@id": "https://seveneightythree.com/#organization"
@@ -390,10 +389,10 @@
       },
       "softwareVersion": "Preview-Live",
       "creator": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "author": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "provider": {
         "@id": "https://seveneightythree.com/#organization",
@@ -449,9 +448,9 @@
           "@type": "ListItem",
           "position": 5,
           "name": "Casa Josefin",
-          "url": "https://theangel.biz/#casa-josefin",
+          "url": "https://argelysoriach.com/#casa-josefin",
           "item": {
-            "@id": "https://theangel.biz/#casa-josefin"
+            "@id": "https://argelysoriach.com/#casa-josefin"
           }
         },
         {
@@ -491,7 +490,7 @@
       "@id": "https://seveneightythree.com/#webpage",
       "url": "https://seveneightythree.com/",
       "name": "Seven Eighty Three | Independent Systems Lab & Venture Foundry",
-      "description": "Lab 783 (Seven Eighty Three) is Angel Ventures’ engineering practice, building zero-dependency digital infrastructure, products, and creative systems.",
+      "description": "Lab 783 (Seven Eighty Three) is Angel’ engineering practice, building zero-dependency digital infrastructure, products, and creative systems.",
       "isPartOf": {
         "@id": "https://seveneightythree.com/#website"
       },
@@ -560,7 +559,7 @@
       "isPartOf": {
         "@id": "https://seveneightythree.com/#webpage"
       },
-      "description": "Seven Eighty Three (Lab 783) is Angel Ventures’ infrastructure engine, building zero-dependency digital systems, the Universe API, and turnkey companies. Angel Ventures grew out of the Lab 783 practice."
+      "description": "Seven Eighty Three (Lab 783) is Angel’ infrastructure engine, building zero-dependency digital systems, the Universe API, and turnkey companies. Angel grew out of the Lab 783 practice."
     },
     {
       "@type": "WebPageElement",
@@ -1190,7 +1189,7 @@
       "isPartOf": {
         "@id": "https://seveneightythree.com/structure/#webpage"
       },
-      "description": "The Angel holds Seven Eighty Three (Operating Lab 01) and Wild Lake Studio (Operating Lab 02). The labs are peers. Lab 783 engineers its own portfolio assets."
+      "description": "Argelys Samuel Oriach holds Seven Eighty Three (Operating Lab 01) and Wild Lake Studio (Operating Lab 02). The labs are peers. Lab 783 engineers its own portfolio assets."
     },
     {
       "@type": "WebPageElement",
@@ -1821,7 +1820,7 @@
       },
       "founder": [
         {
-          "@id": "https://theangel.biz/#person"
+          "@id": "https://argelysoriach.com/#person"
         },
         {
           "@type": "Person",
@@ -1854,15 +1853,15 @@
         "@id": "https://seveneightythree.com/#organization"
       },
       "founder": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "description": "Human-operated acoustic calibration, mastering, and broadcast infrastructure. Entity Classification: Operating Company (Seven Eighty Three Subsidiary)."
     },
     {
       "@type": "Organization",
-      "@id": "https://theangel.biz/#retention-rail",
+      "@id": "https://argelysoriach.com/#retention-rail",
       "name": "Retention Rail",
-      "url": "https://theangel.biz/#retention-rail",
+      "url": "https://argelysoriach.com/#retention-rail",
       "parentOrganization": {
         "@id": "https://seveneightythree.com/#organization"
       },
@@ -1873,14 +1872,14 @@
           "jobTitle": "Founder & CEO"
         },
         {
-          "@id": "https://theangel.biz/#person"
+          "@id": "https://argelysoriach.com/#person"
         }
       ],
       "description": "Human-operated company developing software architecture and infrastructure. Entity Classification: Operating Company (Seven Eighty Three Subsidiary).",
       "alternateName": [
-        "Angel Ventures",
-        "The Angel",
-        "theangel.biz"
+        "Angel",
+        "Argelys Samuel Oriach",
+        "argelysoriach.com"
       ],
       "sameAs": [
         "https://retentionrail.io/"
@@ -1890,9 +1889,9 @@
       "@type": "SoftwareApplication",
       "@id": "https://retentionrail.io/#software",
       "name": "Retention Rail",
-      "url": "https://theangel.biz/#retention-rail",
+      "url": "https://argelysoriach.com/#retention-rail",
       "provider": {
-        "@id": "https://theangel.biz/#retention-rail"
+        "@id": "https://argelysoriach.com/#retention-rail"
       },
       "description": "Software architecture and infrastructure."
     },
@@ -1908,10 +1907,10 @@
     },
     {
       "@type": "Organization",
-      "@id": "https://theangel.biz/#casa-josefin",
+      "@id": "https://argelysoriach.com/#casa-josefin",
       "identifier": "casa-josefin-01",
       "name": "Casa Josefin",
-      "url": "https://theangel.biz/#casa-josefin",
+      "url": "https://argelysoriach.com/#casa-josefin",
       "description": "Culinary publishing house and domestic archive of Josefin Oriach. Publishing infrastructure: Apsis, with Apogee open archive and Perigee paid patronage at a 0.0% platform take rate.",
       "founder": {
         "@id": "https://casajosefin.com/#josefin-oriach"
@@ -1944,9 +1943,9 @@
       "@type": "WebSite",
       "@id": "https://casajosefin.com/#website",
       "name": "Casa Josefin",
-      "url": "https://theangel.biz/#casa-josefin",
+      "url": "https://argelysoriach.com/#casa-josefin",
       "publisher": {
-        "@id": "https://theangel.biz/#casa-josefin"
+        "@id": "https://argelysoriach.com/#casa-josefin"
       },
       "isBasedOn": {
         "@id": "https://apsis.club/#software"
@@ -1973,7 +1972,7 @@
         "@id": "https://casajosefin.com/#website"
       },
       "about": {
-        "@id": "https://theangel.biz/#casa-josefin"
+        "@id": "https://argelysoriach.com/#casa-josefin"
       }
     },
     {
@@ -1984,7 +1983,7 @@
       "url": "https://casajosefin.com/table.html",
       "description": "Small-batch heirloom pantry staples: 55 numbered jars. Single-table supper residencies capped at 8 or 13 seats.",
       "brand": {
-        "@id": "https://theangel.biz/#casa-josefin"
+        "@id": "https://argelysoriach.com/#casa-josefin"
       }
     },
     {
@@ -1997,7 +1996,7 @@
         "@id": "https://casajosefin.com/#website"
       },
       "about": {
-        "@id": "https://theangel.biz/#casa-josefin"
+        "@id": "https://argelysoriach.com/#casa-josefin"
       }
     },
     {
@@ -2008,7 +2007,7 @@
       "url": "https://casajosefin.com/page.html",
       "description": "Saddle-stitched kitchen monographs, unmediated recipes, and essays on domestic labor. Chapbook 001: 100 numbered copies.",
       "brand": {
-        "@id": "https://theangel.biz/#casa-josefin"
+        "@id": "https://argelysoriach.com/#casa-josefin"
       }
     },
     {
@@ -2021,7 +2020,7 @@
         "@id": "https://casajosefin.com/#website"
       },
       "about": {
-        "@id": "https://theangel.biz/#casa-josefin"
+        "@id": "https://argelysoriach.com/#casa-josefin"
       }
     },
     {
@@ -2032,7 +2031,7 @@
       "url": "https://casajosefin.com/house.html",
       "description": "Domestic order, spatial reset protocols, pantry architecture, and non-toxic material care. Manual 001.",
       "brand": {
-        "@id": "https://theangel.biz/#casa-josefin"
+        "@id": "https://argelysoriach.com/#casa-josefin"
       }
     },
     {
@@ -2088,10 +2087,10 @@
     {
       "@type": "Organization",
       "@id": "https://angelventures.biz/#organization",
-      "name": "Angel Ventures",
+      "name": "Angel",
       "url": "https://angelventures.biz/",
       "founder": {
-        "@id": "https://theangel.biz/#person"
+        "@id": "https://argelysoriach.com/#person"
       },
       "subOrganization": [
         {
@@ -2101,11 +2100,11 @@
           "@id": "https://wildlakestudio.com/#organization"
         }
       ],
-      "alternateName": "Angel",
+      "alternateName": "Angel Ventures",
       "email": "hi@theangel.biz",
-      "disambiguatingDescription": "Angel Ventures is the company name; Angel is its short name. The Angel is founder Argelys Samuel Oriach’s personal identity at theangel.biz. The practice is based at angelventures.biz.",
-      "legalName": "Angel Ventures",
-      "description": "Angel Ventures, also known as Angel, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club."
+      "disambiguatingDescription": "Angel is the official company name, also known as Angel Ventures. Argelys Samuel Oriach is its founder and Foundry Architect. His personal website is argelysoriach.com.",
+      "legalName": "Angel",
+      "description": "Angel, also known as Angel Ventures, is a house and venture foundry created by Argelys Samuel Oriach. It builds and owns original systems, software, and standalone ventures, including BASALT at basalt.fm and Apsis at apsis.club."
     },
     {
       "@type": "Organization",

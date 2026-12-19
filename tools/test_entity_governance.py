@@ -3,7 +3,7 @@ from pathlib import Path
 import json,re
 ROOT=Path(__file__).resolve().parents[1]/'seven-eighty-three-website'
 HOLD='https://angelventures.biz/#organization'
-PERSON='https://theangel.biz/#person'
+PERSON='https://argelysoriach.com/#person'
 LAB='https://seveneightythree.com/#organization'
 WILD='https://wildlakestudio.com/#organization'
 
@@ -16,18 +16,18 @@ for path in pages:
  nodes={n['@id']:n for n in graph}
  assert len(nodes)==len(graph),('Duplicate entity IDs',path)
  company=nodes[HOLD];person=nodes[PERSON]
- assert company['name']=='Angel Ventures'
- assert company['alternateName']=='Angel'
+ assert company['name']=='Angel'
+ assert company['alternateName']=='Angel Ventures'
  assert company['@type']=='Organization'
  assert company['url']=='https://angelventures.biz/'
- assert person['url']=='https://theangel.biz/'
+ assert person['url']=='https://argelysoriach.com/'
  assert 'Foundry Architect' in refs(person['jobTitle'])
  assert person['worksFor']=={'@id':HOLD}
  assert nodes[LAB]['parentOrganization']=={'@id':HOLD}
  assert nodes[WILD]['parentOrganization']=={'@id':HOLD}
  footer=re.search(r'<p[^>]*holding-attribution[^>]*>.*?</p>',text,re.S)[0]
- assert 'ANGEL VENTURES' in footer and 'FOUNDRY ARCHITECT:' in footer
- assert 'https://angelventures.biz/' in footer and 'https://theangel.biz/' in footer
+ assert 'ANGEL' in footer and 'FOUNDRY ARCHITECT:' in footer
+ assert 'https://angelventures.biz/' in footer and 'https://argelysoriach.com/' in footer
  assert not re.search(r'MANAGING PRINCIPAL|gothamgay.com',footer,re.I)
  edges={}
  for node in graph:
@@ -43,6 +43,6 @@ for path in pages:
  for node in list(edges):visit(node)
 for name in ['llms.txt','llm.txt']:
  text=(ROOT/name).read_text()
- assert 'Angel Ventures' in text and 'Foundry Architect' in text
+ assert 'Angel' in text and 'Foundry Architect' in text
  assert not re.search('angel investment firm|capital vehicle|managing principal',text,re.I)
 print(f'PASS: {len(pages)} pages; canonical company/person, current role, correct footers, and acyclic hierarchy.')
