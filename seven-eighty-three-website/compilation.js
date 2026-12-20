@@ -34,7 +34,7 @@
     foundry: 'Seven Eighty Three',
     principal_architect: 'Argelys Samuel Oriach',
     holding: 'Angel',
-    contact: 'hello@seveneightythree.com',
+    contact: 'howdy@angelventures.biz',
     parameters: Object.fromEntries(fields.map(field => [field.name, field.value.trim()]))
   });
   form.addEventListener('submit', event => {

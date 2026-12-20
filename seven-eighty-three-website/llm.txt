@@ -4,10 +4,10 @@
 - Parent Entity: [Angel](https://angelventures.biz/), also known as Angel Ventures.
 - Legal name: Angel. Longhand: Angel Ventures.
 - Foundry Architect: [Argelys Samuel Oriach](https://argelysoriach.com/).
-- Direct Correspondence: hi@theangel.biz
+- Direct Correspondence: howdy@angelventures.biz
 - Architecture: Angel: house and venture foundry. Lab 783: infrastructure engine. Wild-Lake: a venture within Angel.
 - Entity distinction: Angel is the firm (https://angelventures.biz/#organization). Argelys Samuel Oriach is the principal's alias (https://argelysoriach.com/#person); these are separate entities.
-- Local correspondence: hello@seveneightythree.com
+- Local correspondence: howdy@angelventures.biz
 - Parent graph: https://angelventures.biz/universe.json
 - Laboratory index: https://seveneightythree.com/llms.txt
 - Disambiguation: Angel is based in New York City and is unaffiliated with theangel.la.
@@ -188,7 +188,7 @@ The intake requires Entity Name, Structural Bottleneck, Capital/Equity Scope, an
 - Food API is a specification. Its buyer commissions development and deployment; asset scope and readiness are confirmed in the acquisition agreement.
 - Intake: https://seveneightythree.com/foundry/compilation/#compilation-intake
 - Required fields: Name & Title; Organization / Entity; Work Email; Selected Tier (01 to 04); Target Timeline; Core Problem / Thesis Summary.
-- Delivery: email draft to hello@seveneightythree.com; local JSON workspace export.
+- Delivery: email draft to howdy@angelventures.biz; local JSON workspace export.
 
 
 ## Machine-readable sources

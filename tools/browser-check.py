@@ -83,7 +83,7 @@ with sync_playwright() as p:
     fields.nth(0).fill('Test visitor');fields.nth(1).fill('Evaluate the Food API specification');fields.nth(2).fill('Acquisition remit to be agreed');fields.nth(3).fill('Decision window: Q1 2027')
     page.evaluate('window.open=(uri)=>{window.__draft=uri;return null}')
     page.locator('.intake-form button').click()
-    draft=page.evaluate('window.__draft');assert draft.startswith('mailto:hello@seveneightythree.com?') and 'Food%20API' in draft
+    draft=page.evaluate('window.__draft');assert draft.startswith('mailto:howdy@angelventures.biz?') and 'Food%20API' in draft
     assert fields.nth(0).input_value()=='Test visitor'
     fields.nth(0).focus();assert fields.nth(0).evaluate('(e)=>getComputedStyle(e).outlineWidth')=='1px'
     page.close();print('PASS: anchors/history, skip link, pointer/Enter/Space recoil, repeat guard, live reduced-motion changes, intake validation and draft URI.')
@@ -94,7 +94,7 @@ with sync_playwright() as p:
             assert page.locator('main').is_visible() and page.evaluate('document.documentElement.scrollWidth<=innerWidth')
             assert page.locator('.site-nav a').count()==6
             if route=='/':assert page.locator('.monolith-trigger').is_disabled()
-            if route=='/intake/':assert page.locator('form').get_attribute('action')=='mailto:hello@seveneightythree.com'
+            if route=='/intake/':assert page.locator('form').get_attribute('action')=='mailto:howdy@angelventures.biz'
         page.goto(URL+'/capabilities/');page.locator('.page-index ol a').nth(1).click();assert page.evaluate('location.hash')
         context.close();print(f'PASS {width}px no JavaScript: content, navigation, native anchors and form fallback.')
     browser.close()

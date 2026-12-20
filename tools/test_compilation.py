@@ -77,7 +77,7 @@ with sync_playwright() as p:
     drafts = page.evaluate('window.drafts'); assert len(drafts) == 1
     uri, target, features = drafts[0]
     u = urlsplit(uri); query = parse_qs(u.query)
-    assert u.scheme == 'mailto' and u.path == 'hello@seveneightythree.com'
+    assert u.scheme == 'mailto' and u.path == 'howdy@angelventures.biz'
     assert '783-TCC-2026 | Tier 03 | Example Entity' == query['subject'][0]
     assert values['#compilation-summary'] in query['body'][0]
     assert 'Work Email:\nalex@example.com' in query['body'][0]
@@ -101,7 +101,7 @@ with sync_playwright() as p:
         context = browser.new_context(java_script_enabled=False, viewport={'width': width, 'height': 900})
         page = context.new_page(); page.goto(BASE + ROUTE)
         form = page.locator('#compilation-intake')
-        assert form.get_attribute('action').startswith('mailto:hello@seveneightythree.com?subject=783-TCC-2026')
+        assert form.get_attribute('action').startswith('mailto:howdy@angelventures.biz?subject=783-TCC-2026')
         assert form.locator('input[required],select[required],textarea[required]').count() == 6
         assert not page.locator('[data-export-brief]').is_visible()
         assert page.locator('h1').is_visible()
