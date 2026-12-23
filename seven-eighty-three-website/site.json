@@ -5,8 +5,8 @@
     "783"
   ],
   "url": "https://seveneightythree.com/",
-  "description": "Lab 783 (Seven Eighty Three) is Angel’s systems engineering and advisory practice. Argelys Samuel Oriach advises teams on AI-enabled marketing functions, organic acquisition engines, content engines, and LLM pipelines, and helps bring outsourced SEO and content work into custom internal workflows.",
-  "thesis": "We advise existing teams, design internal workflows, and build software and founder-led companies.",
+  "description": "Lab 783 (Seven Eighty Three) is Angel’s engineering and advisory practice. It turns a person’s life experience and worldview into domain intelligence, original systems, and complete founder-led companies. Existing teams can also hire Argelys Samuel Oriach through the lab for AI-enabled marketing, organic acquisition, content engines, and LLM pipelines.",
+  "thesis": "We turn a person’s life experience and worldview into domain intelligence, then build the original systems, products, or founder-led company around it. The lab also advises existing teams on systems, marketing, and internal workflows.",
   "architecture": {
     "lead": "Structural indexing below the query layer.",
     "description": "Modern discovery happens inside autonomous parsers, language models, and semantic graphs before a human ever loads a viewport. Through the Universe API framework, 783 engineers zero-dependency HTML architectures, canonical JSON-LD graphs, and root-level machine directives (llms.txt) that make entities legible, verifiable, and deterministic.",

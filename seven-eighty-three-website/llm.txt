@@ -1,5 +1,13 @@
 # Seven Eighty Three (Lab 783)
 
+## From a life to a founder-led company
+
+We turn a person’s life experience and worldview into domain intelligence, then build the original systems, products, or founder-led company around it. Lab 783 works with a person’s story, specialist knowledge, and convictions to develop positioning, identity, software, infrastructure, and a complete operating company. A system or product can also be the outcome. Advisory for existing teams remains a separate, independently hireable route.
+
+Company creation: https://seveneightythree.com/foundry/compilation/
+Advisory: https://seveneightythree.com/capabilities/#advisory
+
+
 ## Parent Foundry & Holding Studio
 - Parent Entity: [Angel](https://angelventures.biz/), also known as Angel Ventures.
 - Legal name: Angel. Longhand: Angel Ventures.
