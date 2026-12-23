@@ -95,12 +95,12 @@ assert '/sitemap.xml\n  Content-Type: application/xml; charset=utf-8' in (ROOT/'
 graph=canonical['@graph']; ids=[n['@id'] for n in graph]; assert len(ids)==len(set(ids))
 org=next(n for n in graph if n['@id']==ORIGIN+'/#organization')
 assert {n['@id'] for n in org['subOrganization']} == {'https://basalt.fm/#organization','https://argelysoriach.com/#retention-rail','https://bullpen.vip/#organization','https://argelysoriach.com/#casa-josefin','https://pogo.vet/#organization'}
-assert 'engineering practice' in org['description'] and 'Angel' in org['description']
+assert 'engineering and advisory practice' in org['description'] and 'Angel' in org['description']
 assert org['parentOrganization']['@id'] == 'https://angelventures.biz/#organization'
 wild_lake = next(n for n in graph if n['@id'] == 'https://wildlakestudio.com/#organization')
 assert 'venture within Angel' in wild_lake['description']
 assert wild_lake['parentOrganization']['@id'] == 'https://angelventures.biz/#organization'
-assert {n['@id'] for n in graph if n.get('@type')=='Service'} == {ORIGIN+'/#venture-compilation'}
+assert {n['@id'] for n in graph if n.get('@type')=='Service'} == {ORIGIN+'/#venture-compilation', ORIGIN+'/#advisory-service'}
 for path in pages:
     route='/' if path==ROOT/'index.html' else '/'+str(path.parent.relative_to(ROOT))+'/'
     for fragment in ['webpage','breadcrumbs','sections']:assert ORIGIN+route+'#'+fragment in ids

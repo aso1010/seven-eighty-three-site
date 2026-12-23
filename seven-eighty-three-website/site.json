@@ -5,8 +5,8 @@
     "783"
   ],
   "url": "https://seveneightythree.com/",
-  "description": "Lab 783 (Seven Eighty Three) is Angel’s engineering practice, building zero-dependency digital infrastructure, products, and creative systems.",
-  "thesis": "We found and compile sovereign companies from a founder's worldview and domain intelligence.",
+  "description": "Lab 783 (Seven Eighty Three) is Angel’s systems engineering and advisory practice. Argelys Samuel Oriach advises teams on AI-enabled marketing functions, organic acquisition engines, content engines, and LLM pipelines, and helps bring outsourced SEO and content work into custom internal workflows.",
+  "thesis": "We advise existing teams, design internal workflows, and build software and founder-led companies.",
   "architecture": {
     "lead": "Structural indexing below the query layer.",
     "description": "Modern discovery happens inside autonomous parsers, language models, and semantic graphs before a human ever loads a viewport. Through the Universe API framework, 783 engineers zero-dependency HTML architectures, canonical JSON-LD graphs, and root-level machine directives (llms.txt) that make entities legible, verifiable, and deterministic.",
@@ -530,14 +530,17 @@
   ],
   "foundry_url": "https://seveneightythree.com/foundry/",
   "advisory": {
+    "provider": "Lab 783",
+    "lead": "Argelys Samuel Oriach",
+    "url": "https://seveneightythree.com/capabilities/#advisory",
     "scope": [
-      "Architectural Diagnostic",
-      "Fee-for-Build Compilation",
-      "Co-Venture Compilation",
-      "Whole-Company Acquisition"
+      "AI-enabled marketing advisory",
+      "Organic acquisition strategy",
+      "Content operations advisory",
+      "LLM pipeline design",
+      "In-house SEO and content workflow design"
     ],
-    "inquiries": "howdy@angelventures.biz",
-    "terms": "Scope, rights, timelines, and commercial terms are agreed before work starts."
+    "inquiries": "https://seveneightythree.com/intake/"
   },
   "venture_compilation": {
     "id": "https://seveneightythree.com/#venture-compilation",

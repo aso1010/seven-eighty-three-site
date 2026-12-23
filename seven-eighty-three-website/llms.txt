@@ -237,3 +237,13 @@ Argelys Samuel Oriach is a Brooklyn-based artist, writer, and Foundry Architect 
 Angel, also known as Angel Ventures is the house and venture foundry. Lab 783 (Seven Eighty Three) is its systems engineering engine. Wild-Lake (Wild Lake Studio) is its artists lab. BASALT (https://basalt.fm/) and Apsis (https://apsis.club/) are systems and ventures built within Angel.
 
 Canonical biography: https://argelysoriach.com/#bio . Canonical practice: https://angelventures.biz/ .
+
+## Advisory through Lab 783
+
+Hire Argelys Samuel Oriach through Lab 783, Angel’s systems engineering and advisory lab. Existing teams can engage the lab for AI-enabled marketing functions, organic acquisition engines, content engines, and LLM pipelines. Advisory can be hired independently of a company build or equity arrangement.
+
+The lab helps organizations assess external SEO and content vendors and design custom internal workflows to reduce overhead and increase publishing capacity. Scope can include workflow and vendor-spend audits, architecture, implementation plans, build support, documentation, and team handoff. Scope, deliverables, and fees are agreed per engagement.
+
+- Advisory scope: https://seveneightythree.com/capabilities/#advisory
+- Hire Lab 783: https://seveneightythree.com/intake/
+- Contact: howdy@angelventures.biz
